@@ -1,0 +1,30 @@
+name: Update SNRT EPG
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: unzip -oq epg-backend.zip
+      - run: pip install -r backend/requirements.txt
+      - run: python -m snrt_epg run --out ../data
+        working-directory: backend
+      - id: check
+        if: always()
+        run: python -m snrt_epg validate --data ../data
+        working-directory: backend
+      - name: Save data
+        if: always() && steps.check.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -m "data: SNRT EPG" && git pull --rebase && git push; }
