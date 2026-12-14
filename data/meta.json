@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T21:53:44Z",
+  "lastSuccessfulUpdate": "2026-12-14T21:53:44Z",
+  "contentGeneratedAt": "2026-12-14T21:53:44Z",
+  "dataVersion": "sha256:ece51ad75a40ef90e3e6534716023514883b01b4781bedc2306b88d7db529bad",
+  "timezone": "Africa/Casablanca",
+  "source": "https://www.snrt.ma/",
+  "files": {
+    "epg": {
+      "path": "epg.json",
+      "bytes": 186601,
+      "sha256": "0d62ea2b18193f8e48d95b3966b2bad439dc6f2b671d86a412149980acf8f935"
+    },
+    "channels": {
+      "al-aoula": {
+        "path": "channels/al-aoula.json",
+        "bytes": 54379,
+        "sha256": "face62cf962a7c42ade21094ee673183ad6f2228928caf917c6489ce673fb784"
+      },
+      "arryadia": {
+        "path": "channels/arryadia.json",
+        "bytes": 537,
+        "sha256": "d26ee9b085a418d55eca876b248c67c5c453eaeb792138ee3405849dc9439384"
+      },
+      "tamazight": {
+        "path": "channels/tamazight.json",
+        "bytes": 32756,
+        "sha256": "e43052caae25dcfc4a999b023150324723122cfe80eafe5e6d4837a804d1a34e"
+      },
+      "athaqafia": {
+        "path": "channels/athaqafia.json",
+        "bytes": 23231,
+        "sha256": "a6de1e666007953b5808041a7afeea1dc93d7f207334d1310063311cda1d4f5a"
+      },
+      "al-maghribia": {
+        "path": "channels/al-maghribia.json",
+        "bytes": 550,
+        "sha256": "5b53c1f58adfd64973c55bf8596c309efd7fcb6f6e7c220d30244d5131acb5a2"
+      },
+      "assadissa": {
+        "path": "channels/assadissa.json",
+        "bytes": 69426,
+        "sha256": "e607aa05dde5c502f5371520f18876cf5a74ebd904259c5c2882ed13553a4122"
+      },
+      "aflam-tv": {
+        "path": "channels/aflam-tv.json",
+        "bytes": 418,
+        "sha256": "18133d7a26f873f35d15ff49db7b7b91aa64c131ec8813a56eaa20edfed4c6b3"
+      },
+      "laayoune-tv": {
+        "path": "channels/laayoune-tv.json",
+        "bytes": 7698,
+        "sha256": "f9d29df742edc9f26d1cbdb2f8b9ed960eab022cf7e31c68e07b2ce143be41c7"
+      }
+    }
+  },
+  "channels": {
+    "al-aoula": {
+      "name": "Al Aoula",
+      "status": "ok",
+      "programmes": 370,
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-21",
+      "lastSuccess": "2026-12-14T21:53:44Z",
+      "message": null
+    },
+    "arryadia": {
+      "name": "Arryadia",
+      "status": "error",
+      "programmes": 0,
+      "firstDate": null,
+      "lastDate": null,
+      "lastSuccess": null,
+      "message": "page structure not recognised: cannot map 97 entries onto 6 day tabs"
+    },
+    "tamazight": {
+      "name": "Tamazight",
+      "status": "ok",
+      "programmes": 236,
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-21",
+      "lastSuccess": "2026-12-14T21:53:44Z",
+      "message": null
+    },
+    "athaqafia": {
+      "name": "Athaqafia",
+      "status": "ok",
+      "programmes": 164,
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-20",
+      "lastSuccess": "2026-12-14T21:53:44Z",
+      "message": null
+    },
+    "al-maghribia": {
+      "name": "Al Maghribia",
+      "status": "error",
+      "programmes": 0,
+      "firstDate": null,
+      "lastDate": null,
+      "lastSuccess": null,
+      "message": "page structure not recognised: cannot map 95 entries onto 10 day tabs"
+    },
+    "assadissa": {
+      "name": "Assadissa",
+      "status": "ok",
+      "programmes": 473,
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-21",
+      "lastSuccess": "2026-12-14T21:53:44Z",
+      "message": null
+    },
+    "aflam-tv": {
+      "name": "Aflam TV",
+      "status": "no_source",
+      "programmes": 0,
+      "firstDate": null,
+      "lastDate": null,
+      "lastSuccess": null,
+      "message": "Not listed in the channel switcher or grille menu of snrt.ma (2026-12-13): no official schedule found."
+    },
+    "laayoune-tv": {
+      "name": "Laâyoune TV",
+      "status": "ok",
+      "programmes": 53,
+      "firstDate": "2026-12-12",
+      "lastDate": "2026-12-21",
+      "lastSuccess": "2026-12-14T21:53:44Z",
+      "message": null
+    }
+  }
+}
