@@ -1,10 +1,5 @@
-{"schemaVersion":1,"generatedAt":"2026-12-15T19:38:20Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-16T11:47:24Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
-{"id":"5f9224b67526","date":"2026-12-13","start":"2026-12-13T00:00:00+00:00","end":"2026-12-13T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
-{"id":"a749a55956eb","date":"2026-12-13","start":"2026-12-13T00:30:00+00:00","title":"amdah"},
-{"id":"131b235fffca","date":"2026-12-13","start":"2026-12-13T22:00:00+00:00","end":"2026-12-13T22:30:00+00:00","title":"Al maida assahrawia"},
-{"id":"efef3ac27d75","date":"2026-12-13","start":"2026-12-13T22:30:00+00:00","end":"2026-12-13T23:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"fe1ccfa66088","date":"2026-12-13","start":"2026-12-13T23:00:00+00:00","end":"2026-12-14T00:00:00+00:00","title":"Saharat layali azawan"},
 {"id":"033be9d576bc","date":"2026-12-14","start":"2026-12-14T00:00:00+00:00","end":"2026-12-14T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
 {"id":"8afddb3f4865","date":"2026-12-14","start":"2026-12-14T00:30:00+00:00","title":"amdah"},
 {"id":"6b5e861e9cb8","date":"2026-12-14","start":"2026-12-14T22:00:00+00:00","end":"2026-12-14T22:15:00+00:00","title":"Hiraf watohaf"},
