@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-16T11:47:24Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-16T21:10:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"b664c1594f1e","date":"2026-12-14","start":"2026-12-14T00:30:00+00:00","end":"2026-12-14T00:50:00+00:00","title":"100% Raqmi"},
 {"id":"2c8015008fa8","date":"2026-12-14","start":"2026-12-14T00:50:00+00:00","end":"2026-12-14T01:50:00+00:00","title":"Ard lbaraka"},
@@ -95,7 +95,7 @@
 {"id":"34e1fc1cb0d4","date":"2026-12-16","start":"2026-12-16T08:00:00+00:00","end":"2026-12-16T08:55:00+00:00","title":"Alf Mrahba"},
 {"id":"268865852800","date":"2026-12-16","start":"2026-12-16T08:55:00+00:00","end":"2026-12-16T09:55:00+00:00","title":"Amelay"},
 {"id":"d054f510d9d9","date":"2026-12-16","start":"2026-12-16T09:55:00+00:00","end":"2026-12-16T10:50:00+00:00","title":"Dounia Douara"},
-{"id":"2d036474fc50","date":"2026-12-16","start":"2026-12-16T10:50:00+00:00","end":"2026-12-16T11:45:00+00:00","title":"Oussrati","live":true},
+{"id":"2d036474fc50","date":"2026-12-16","start":"2026-12-16T10:50:00+00:00","end":"2026-12-16T11:45:00+00:00","title":"Oussrati"},
 {"id":"b342859f4205","date":"2026-12-16","start":"2026-12-16T11:45:00+00:00","end":"2026-12-16T12:15:00+00:00","title":"Moumou iniya"},
 {"id":"a79507eedfe3","date":"2026-12-16","start":"2026-12-16T12:15:00+00:00","end":"2026-12-16T12:50:00+00:00","title":"Ana w yak"},
 {"id":"82bbf504b1af","date":"2026-12-16","start":"2026-12-16T12:50:00+00:00","end":"2026-12-16T13:00:00+00:00","title":"STAND UP"},
@@ -113,7 +113,7 @@
 {"id":"a00160d8a22d","date":"2026-12-16","start":"2026-12-16T18:50:00+00:00","end":"2026-12-16T19:25:00+00:00","title":"Moumou iniya"},
 {"id":"9150ff4058c2","date":"2026-12-16","start":"2026-12-16T19:25:00+00:00","end":"2026-12-16T19:45:00+00:00","title":"SAAD WA LHNA"},
 {"id":"21219a3ba4ff","date":"2026-12-16","start":"2026-12-16T19:45:00+00:00","end":"2026-12-16T19:55:00+00:00","title":"STAND UP"},
-{"id":"70f01929c81f","date":"2026-12-16","start":"2026-12-16T19:55:00+00:00","end":"2026-12-16T20:30:00+00:00","title":"Ana w yak"},
+{"id":"70f01929c81f","date":"2026-12-16","start":"2026-12-16T19:55:00+00:00","end":"2026-12-16T20:30:00+00:00","title":"Ana w yak","live":true},
 {"id":"bce83f59d484","date":"2026-12-16","start":"2026-12-16T20:30:00+00:00","end":"2026-12-16T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"b7bf80f203c0","date":"2026-12-16","start":"2026-12-16T21:20:00+00:00","end":"2026-12-16T21:30:00+00:00","title":"Météo","category":"Météo"},
 {"id":"f452dad1c1e8","date":"2026-12-16","start":"2026-12-16T21:30:00+00:00","end":"2026-12-16T22:30:00+00:00","title":"BIYED W KHEL"},

@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-16T11:47:24Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-16T21:10:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"6be4cd04596c","date":"2026-12-14","start":"2026-12-14T00:30:00+00:00","end":"2026-12-14T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
 {"id":"75c90d7f120e","date":"2026-12-14","start":"2026-12-14T01:00:00+00:00","end":"2026-12-14T02:30:00+00:00","title":"film"},
@@ -65,7 +65,7 @@
 {"id":"bd8339896323","date":"2026-12-16","start":"2026-12-16T18:15:00+00:00","end":"2026-12-16T19:15:00+00:00","title":"tawanza"},
 {"id":"089785e933ca","date":"2026-12-16","start":"2026-12-16T19:15:00+00:00","end":"2026-12-16T19:30:00+00:00","title":"anamal n tmazightte"},
 {"id":"de3041e61af6","date":"2026-12-16","start":"2026-12-16T19:30:00+00:00","end":"2026-12-16T20:00:00+00:00","title":"imssdi"},
-{"id":"5910e271a31a","date":"2026-12-16","start":"2026-12-16T20:00:00+00:00","end":"2026-12-16T20:15:00+00:00","title":"timertte n tzouri"},
+{"id":"5910e271a31a","date":"2026-12-16","start":"2026-12-16T20:00:00+00:00","end":"2026-12-16T20:15:00+00:00","title":"timertte n tzouri","live":true},
 {"id":"c3a224bb2b8b","date":"2026-12-16","start":"2026-12-16T20:15:00+00:00","end":"2026-12-16T20:30:00+00:00","title":"magic code"},
 {"id":"c01db1013ca2","date":"2026-12-16","start":"2026-12-16T20:30:00+00:00","end":"2026-12-16T21:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"d1eb1d1493cf","date":"2026-12-16","start":"2026-12-16T21:00:00+00:00","end":"2026-12-16T21:30:00+00:00","title":"imssdi"},

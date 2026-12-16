@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-16T11:47:24Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-16T21:10:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"be526d84ca50","date":"2026-12-14","start":"2026-12-14T12:02:00+00:00","end":"2026-12-14T12:07:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"669a143ba472","date":"2026-12-14","start":"2026-12-14T12:07:00+00:00","end":"2026-12-14T12:34:00+00:00","title":"Moubdiounes"},
@@ -49,7 +49,7 @@
 {"id":"5098d0e0a1b2","date":"2026-12-16","start":"2026-12-16T18:00:00+00:00","end":"2026-12-16T18:35:00+00:00","title":"Hadaik laha tarikh"},
 {"id":"b902ef6892f3","date":"2026-12-16","start":"2026-12-16T18:35:00+00:00","end":"2026-12-16T19:00:00+00:00","title":"Zamane Attakafa"},
 {"id":"4ef2b32b5075","date":"2026-12-16","start":"2026-12-16T19:00:00+00:00","end":"2026-12-16T19:50:00+00:00","title":"Bent Bladi"},
-{"id":"a343f61ae41c","date":"2026-12-16","start":"2026-12-16T19:50:00+00:00","end":"2026-12-16T20:30:00+00:00","title":"Matahif al Maghreb"},
+{"id":"a343f61ae41c","date":"2026-12-16","start":"2026-12-16T19:50:00+00:00","end":"2026-12-16T20:30:00+00:00","title":"Matahif al Maghreb","live":true},
 {"id":"ed52ec51be38","date":"2026-12-16","start":"2026-12-16T20:30:00+00:00","end":"2026-12-16T21:15:00+00:00","title":"Sira wa Massar"},
 {"id":"1e9cc9a4dd0a","date":"2026-12-16","start":"2026-12-16T21:15:00+00:00","end":"2026-12-16T22:05:00+00:00","title":"Atlas al Maghreb"},
 {"id":"f5946cc55bd1","date":"2026-12-16","start":"2026-12-16T22:05:00+00:00","end":"2026-12-16T23:05:00+00:00","title":"Li Nikach"},
