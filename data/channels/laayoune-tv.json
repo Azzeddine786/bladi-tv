@@ -1,12 +1,5 @@
-{"schemaVersion":1,"generatedAt":"2026-12-16T21:10:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-17T06:01:43Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
-{"id":"033be9d576bc","date":"2026-12-14","start":"2026-12-14T00:00:00+00:00","end":"2026-12-14T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
-{"id":"8afddb3f4865","date":"2026-12-14","start":"2026-12-14T00:30:00+00:00","title":"amdah"},
-{"id":"6b5e861e9cb8","date":"2026-12-14","start":"2026-12-14T22:00:00+00:00","end":"2026-12-14T22:15:00+00:00","title":"Hiraf watohaf"},
-{"id":"4bb0e5da3b51","date":"2026-12-14","start":"2026-12-14T22:15:00+00:00","end":"2026-12-14T22:30:00+00:00","title":"Bismilahi lahi namdah"},
-{"id":"c3f82683cee5","date":"2026-12-14","start":"2026-12-14T22:30:00+00:00","end":"2026-12-14T23:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"db1e5f496dc9","date":"2026-12-14","start":"2026-12-14T23:00:00+00:00","end":"2026-12-14T23:30:00+00:00","title":"TOURATHAK LAK"},
-{"id":"52a832f71819","date":"2026-12-14","start":"2026-12-14T23:30:00+00:00","end":"2026-12-15T00:00:00+00:00","title":"Safar wa istikchaf aabra assahrae"},
 {"id":"31e72e5f270f","date":"2026-12-15","start":"2026-12-15T00:00:00+00:00","end":"2026-12-15T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
 {"id":"75ead5159373","date":"2026-12-15","start":"2026-12-15T00:30:00+00:00","title":"amdah"},
 {"id":"a7ef541a6733","date":"2026-12-15","start":"2026-12-15T22:00:00+00:00","end":"2026-12-15T22:30:00+00:00","title":"Konoz Mina Sahra"},
@@ -16,7 +9,7 @@
 {"id":"b58efa969df1","date":"2026-12-16","start":"2026-12-16T00:00:00+00:00","end":"2026-12-16T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
 {"id":"0414cec72ef6","date":"2026-12-16","start":"2026-12-16T00:30:00+00:00","title":"amdah"},
 {"id":"c7fcac2bbdf4","date":"2026-12-16","start":"2026-12-16T22:00:00+00:00","end":"2026-12-16T22:30:00+00:00","title":"Al maida assahrawia"},
-{"id":"a7fb1d15c391","date":"2026-12-16","start":"2026-12-16T22:30:00+00:00","end":"2026-12-16T23:00:00+00:00","title":"JT","category":"Journal"},
+{"id":"a7fb1d15c391","date":"2026-12-16","start":"2026-12-16T22:30:00+00:00","end":"2026-12-16T23:00:00+00:00","title":"JT","category":"En direct Journal"},
 {"id":"c698dd1eb53e","date":"2026-12-16","start":"2026-12-16T23:00:00+00:00","end":"2026-12-17T00:00:00+00:00","title":"Saharat layali azawan"},
 {"id":"59521e02202a","date":"2026-12-17","start":"2026-12-17T00:00:00+00:00","end":"2026-12-17T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
 {"id":"57a4426bef00","date":"2026-12-17","start":"2026-12-17T00:30:00+00:00","title":"amdah"},
