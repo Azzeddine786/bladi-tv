@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-17T06:01:43Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-17T13:20:16Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"5b0bd3a360f7","date":"2026-12-15","start":"2026-12-15T00:30:00+00:00","end":"2026-12-15T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
 {"id":"c158dbae2eae","date":"2026-12-15","start":"2026-12-15T01:00:00+00:00","end":"2026-12-15T02:30:00+00:00","title":"film"},
@@ -50,7 +50,7 @@
 {"id":"f17be3855308","date":"2026-12-16","start":"2026-12-16T21:30:00+00:00","end":"2026-12-16T22:00:00+00:00","title":"chaan mahalli"},
 {"id":"34e15535c3fa","date":"2026-12-16","start":"2026-12-16T22:00:00+00:00","end":"2026-12-16T22:13:00+00:00","title":"Izuran"},
 {"id":"2ae92fd3a903","date":"2026-12-16","start":"2026-12-16T22:13:00+00:00","end":"2026-12-16T22:45:00+00:00","title":"azday"},
-{"id":"03f5c391b07c","date":"2026-12-16","start":"2026-12-16T22:45:00+00:00","end":"2026-12-16T23:00:00+00:00","title":"quafillatte achaire","live":true},
+{"id":"03f5c391b07c","date":"2026-12-16","start":"2026-12-16T22:45:00+00:00","end":"2026-12-16T23:00:00+00:00","title":"quafillatte achaire"},
 {"id":"e982534b2e70","date":"2026-12-16","start":"2026-12-16T23:00:00+00:00","end":"2026-12-17T00:30:00+00:00","title":"tifray"},
 {"id":"7c6f607770d3","date":"2026-12-16","start":"2026-12-16T23:00:00+00:00","end":"2026-12-17T00:30:00+00:00","title":"documentaire","category":"Documentaire"},
 {"id":"dc021d7eeecc","date":"2026-12-17","start":"2026-12-17T00:30:00+00:00","end":"2026-12-17T01:00:00+00:00","title":"JT+meteo","category":"Journal"},
@@ -59,7 +59,7 @@
 {"id":"38eb866e374f","date":"2026-12-17","start":"2026-12-17T12:00:00+00:00","end":"2026-12-17T12:05:00+00:00","title":"Début des émissions"},
 {"id":"b6105210303e","date":"2026-12-17","start":"2026-12-17T12:05:00+00:00","end":"2026-12-17T12:15:00+00:00","title":"kalam al kalbe"},
 {"id":"43554c6ef23d","date":"2026-12-17","start":"2026-12-17T12:15:00+00:00","end":"2026-12-17T12:30:00+00:00","title":"AGHAWAS ASGDAN"},
-{"id":"4f7d6d11dcad","date":"2026-12-17","start":"2026-12-17T12:30:00+00:00","end":"2026-12-17T12:45:00+00:00","title":"meteo"},
+{"id":"4f7d6d11dcad","date":"2026-12-17","start":"2026-12-17T12:30:00+00:00","end":"2026-12-17T12:45:00+00:00","title":"meteo","live":true},
 {"id":"58f75455b9b7","date":"2026-12-17","start":"2026-12-17T12:45:00+00:00","end":"2026-12-17T13:00:00+00:00","title":"mamenek"},
 {"id":"899f21fd5f0a","date":"2026-12-17","start":"2026-12-17T13:00:00+00:00","end":"2026-12-17T14:00:00+00:00","title":"tawanza"},
 {"id":"ffd00fdf8fd6","date":"2026-12-17","start":"2026-12-17T14:00:00+00:00","end":"2026-12-17T14:30:00+00:00","title":"JT","category":"Journal"},
