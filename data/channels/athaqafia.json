@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-17T13:20:16Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-17T22:12:51Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"924696572012","date":"2026-12-15","start":"2026-12-15T00:00:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"143ca321dc33","date":"2026-12-15","start":"2026-12-15T12:02:00+00:00","end":"2026-12-15T12:07:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
@@ -38,7 +38,7 @@
 {"id":"153dcd7bb174","date":"2026-12-16","start":"2026-12-16T23:05:00+00:00","end":"2026-12-16T23:55:00+00:00","title":"Marrou min houna"},
 {"id":"5c23bb47245d","date":"2026-12-16","start":"2026-12-16T23:55:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"6db1aac0797c","date":"2026-12-17","start":"2026-12-17T12:02:00+00:00","end":"2026-12-17T12:05:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
-{"id":"31d5dbd9f39f","date":"2026-12-17","start":"2026-12-17T12:05:00+00:00","end":"2026-12-17T12:50:00+00:00","title":"Ecologica","live":true},
+{"id":"31d5dbd9f39f","date":"2026-12-17","start":"2026-12-17T12:05:00+00:00","end":"2026-12-17T12:50:00+00:00","title":"Ecologica"},
 {"id":"10729bd75e3d","date":"2026-12-17","start":"2026-12-17T12:50:00+00:00","end":"2026-12-17T13:30:00+00:00","title":"Bent Bladi"},
 {"id":"d0802f12b811","date":"2026-12-17","start":"2026-12-17T13:30:00+00:00","end":"2026-12-17T14:20:00+00:00","title":"Amoudo"},
 {"id":"d1c2e5ca98c7","date":"2026-12-17","start":"2026-12-17T14:20:00+00:00","end":"2026-12-17T15:10:00+00:00","title":"Afak"},
@@ -52,7 +52,7 @@
 {"id":"90e8078f2224","date":"2026-12-17","start":"2026-12-17T20:10:00+00:00","end":"2026-12-17T20:40:00+00:00","title":"Matahif al Maghreb"},
 {"id":"518d5d300459","date":"2026-12-17","start":"2026-12-17T20:40:00+00:00","end":"2026-12-17T21:30:00+00:00","title":"Li Nikach"},
 {"id":"9ebe1d5ca093","date":"2026-12-17","start":"2026-12-17T21:30:00+00:00","end":"2026-12-17T22:00:00+00:00","title":"Zamane Attakafa"},
-{"id":"43b40e7bbe5f","date":"2026-12-17","start":"2026-12-17T22:00:00+00:00","end":"2026-12-17T22:30:00+00:00","title":"émission spécial"},
+{"id":"43b40e7bbe5f","date":"2026-12-17","start":"2026-12-17T22:00:00+00:00","end":"2026-12-17T22:30:00+00:00","title":"émission spécial","live":true},
 {"id":"c0f21942a463","date":"2026-12-17","start":"2026-12-17T22:30:00+00:00","end":"2026-12-17T23:10:00+00:00","title":"Atlas al Maghreb"},
 {"id":"3ae5d81238a5","date":"2026-12-17","start":"2026-12-17T23:10:00+00:00","end":"2026-12-17T23:55:00+00:00","title":"Marrou min houna"},
 {"id":"71e8443d6509","date":"2026-12-17","start":"2026-12-17T23:55:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
