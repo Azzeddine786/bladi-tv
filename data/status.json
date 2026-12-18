@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T22:12:51Z",
+  "generatedAt": "2026-12-18T05:31:47Z",
   "run": {
-    "startedAt": "2026-12-17T22:12:51Z",
+    "startedAt": "2026-12-18T05:31:47Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -9,7 +9,7 @@
     "robots": {
       "https://www.snrt.ma": "robots.txt read"
     },
-    "durationSeconds": 11.4,
+    "durationSeconds": 10.3,
     "ok": true,
     "publishedNewData": true
   },
@@ -26,7 +26,7 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 399,
-      "programmes": 251,
+      "programmes": 211,
       "unknownEnd": 1,
       "tabDates": [
         "2026-12-11",
@@ -46,7 +46,7 @@
       "reasons": [],
       "warnings": [
         "day panes inferred from the clock: the page structure offers no per-day container",
-        "148 programme(s) outside the retention window dropped"
+        "188 programme(s) outside the retention window dropped"
       ]
     },
     {
@@ -80,8 +80,8 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 268,
-      "programmes": 161,
-      "unknownEnd": 7,
+      "programmes": 138,
+      "unknownEnd": 6,
       "tabDates": [
         "2026-12-11",
         "2026-12-12",
@@ -110,7 +110,7 @@
         "ven 18/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
         "sam 19/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
         "dim 20/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
-        "97 programme(s) outside the retention window dropped"
+        "120 programme(s) outside the retention window dropped"
       ]
     },
     {
@@ -124,8 +124,8 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 184,
-      "programmes": 111,
-      "unknownEnd": 7,
+      "programmes": 93,
+      "unknownEnd": 6,
       "tabDates": [
         "2026-12-11",
         "2026-12-12",
@@ -144,7 +144,7 @@
       "reasons": [],
       "warnings": [
         "day panes inferred from the clock: the page structure offers no per-day container",
-        "73 programme(s) outside the retention window dropped"
+        "91 programme(s) outside the retention window dropped"
       ]
     },
     {
@@ -178,7 +178,7 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 511,
-      "programmes": 318,
+      "programmes": 269,
       "unknownEnd": 1,
       "tabDates": [
         "2026-12-11",
@@ -198,7 +198,7 @@
       "reasons": [],
       "warnings": [
         "day panes inferred from the clock: the page structure offers no per-day container",
-        "193 programme(s) outside the retention window dropped"
+        "242 programme(s) outside the retention window dropped"
       ]
     },
     {
@@ -234,8 +234,8 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 58,
-      "programmes": 35,
-      "unknownEnd": 7,
+      "programmes": 29,
+      "unknownEnd": 6,
       "tabDates": [
         "2026-12-11",
         "2026-12-12",
@@ -254,7 +254,7 @@
       "reasons": [],
       "warnings": [
         "day panes inferred from the clock: the page structure offers no per-day container",
-        "23 programme(s) outside the retention window dropped"
+        "29 programme(s) outside the retention window dropped"
       ]
     }
   ]
