@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-18T05:31:47Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-18T12:55:59Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"739f235d0a26","date":"2026-12-16","start":"2026-12-16T00:00:00+00:00","end":"2026-12-16T00:30:00+00:00","title":"Mawrouth hay"},
 {"id":"5f43d8bc6c18","date":"2026-12-16","start":"2026-12-16T00:30:00+00:00","end":"2026-12-16T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
@@ -62,7 +62,7 @@
 {"id":"52162aa787ea","date":"2026-12-18","start":"2026-12-18T02:30:00+00:00","title":"tamawaytte"},
 {"id":"3ae5f96cee33","date":"2026-12-18","start":"2026-12-18T12:00:00+00:00","end":"2026-12-18T12:05:00+00:00","title":"Début des émissions"},
 {"id":"5a540bb31e0e","date":"2026-12-18","start":"2026-12-18T12:05:00+00:00","end":"2026-12-18T12:15:00+00:00","title":"kalam al kalbe"},
-{"id":"3740508376b3","date":"2026-12-18","start":"2026-12-18T12:15:00+00:00","end":"2026-12-18T13:00:00+00:00","title":"AGHAWAS ASGDAN"},
+{"id":"3740508376b3","date":"2026-12-18","start":"2026-12-18T12:15:00+00:00","end":"2026-12-18T13:00:00+00:00","title":"AGHAWAS ASGDAN","live":true},
 {"id":"d350faa4420f","date":"2026-12-18","start":"2026-12-18T13:00:00+00:00","end":"2026-12-18T13:05:00+00:00","title":"meteo"},
 {"id":"089392d363fc","date":"2026-12-18","start":"2026-12-18T13:05:00+00:00","end":"2026-12-18T14:00:00+00:00","title":"tawanza"},
 {"id":"48ec47b6ca4d","date":"2026-12-18","start":"2026-12-18T14:00:00+00:00","end":"2026-12-18T14:30:00+00:00","title":"JT","category":"Journal"},

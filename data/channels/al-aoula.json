@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-18T05:31:47Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-18T12:55:59Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"a1535b8cf847","date":"2026-12-16","start":"2026-12-16T00:05:00+00:00","end":"2026-12-16T00:40:00+00:00","title":"Moumou iniya"},
 {"id":"9cc00814d136","date":"2026-12-16","start":"2026-12-16T00:40:00+00:00","end":"2026-12-16T01:00:00+00:00","title":"SAAD WA LHNA"},
@@ -99,7 +99,7 @@
 {"id":"48e573e0ee14","date":"2026-12-18","start":"2026-12-18T09:40:00+00:00","end":"2026-12-18T10:40:00+00:00","title":"Dounia Douara"},
 {"id":"3c27fbff7269","date":"2026-12-18","start":"2026-12-18T10:40:00+00:00","end":"2026-12-18T11:35:00+00:00","title":"Oussrati"},
 {"id":"b2306c15f3e6","date":"2026-12-18","start":"2026-12-18T11:35:00+00:00","end":"2026-12-18T12:10:00+00:00","title":"Moumou iniya"},
-{"id":"e23ac5f2e120","date":"2026-12-18","start":"2026-12-18T12:10:00+00:00","end":"2026-12-18T12:50:00+00:00","title":"Prière du vendredi","category":"Prière"},
+{"id":"e23ac5f2e120","date":"2026-12-18","start":"2026-12-18T12:10:00+00:00","end":"2026-12-18T12:50:00+00:00","title":"Prière du vendredi","category":"En direct Prière"},
 {"id":"bb51de3561d3","date":"2026-12-18","start":"2026-12-18T12:50:00+00:00","end":"2026-12-18T13:00:00+00:00","title":"STAND UP"},
 {"id":"043bd883f532","date":"2026-12-18","start":"2026-12-18T13:00:00+00:00","end":"2026-12-18T13:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"9d42e90ac62f","date":"2026-12-18","start":"2026-12-18T13:20:00+00:00","end":"2026-12-18T13:30:00+00:00","title":"Météo","category":"Météo"},
