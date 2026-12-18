@@ -1,7 +1,7 @@
-{"schemaVersion":1,"generatedAt":"2026-12-18T12:55:59Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-18T22:07:39Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"aa78a433b202","date":"2026-12-18","start":"2026-12-18T12:02:00+00:00","end":"2026-12-18T12:04:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
-{"id":"c72dd81f0b7e","date":"2026-12-18","start":"2026-12-18T12:04:00+00:00","end":"2026-12-18T12:50:00+00:00","title":"Atlas al maghrib","live":true},
+{"id":"c72dd81f0b7e","date":"2026-12-18","start":"2026-12-18T12:04:00+00:00","end":"2026-12-18T12:50:00+00:00","title":"Atlas al maghrib"},
 {"id":"f7fae79fa908","date":"2026-12-18","start":"2026-12-18T12:50:00+00:00","end":"2026-12-18T13:15:00+00:00","title":"matahif wa atar"},
 {"id":"ab4ffd9779de","date":"2026-12-18","start":"2026-12-18T13:15:00+00:00","end":"2026-12-18T13:30:00+00:00","title":"Amdah"},
 {"id":"3d3bb1e6477b","date":"2026-12-18","start":"2026-12-18T13:30:00+00:00","end":"2026-12-18T14:10:00+00:00","title":"Priere du vendredi"},
@@ -14,7 +14,7 @@
 {"id":"94605ebeac25","date":"2026-12-18","start":"2026-12-18T18:15:00+00:00","end":"2026-12-18T19:05:00+00:00","title":"roya"},
 {"id":"c8d0f569f3e4","date":"2026-12-18","start":"2026-12-18T19:05:00+00:00","end":"2026-12-18T19:40:00+00:00","title":"Ya Mouja ghanni"},
 {"id":"50b2d5672922","date":"2026-12-18","start":"2026-12-18T19:40:00+00:00","end":"2026-12-18T20:20:00+00:00","title":"Ecologica"},
-{"id":"b5645536d421","date":"2026-12-18","start":"2026-12-18T20:20:00+00:00","end":"2026-12-18T21:00:00+00:00","title":"Sira wa Massar"},
+{"id":"b5645536d421","date":"2026-12-18","start":"2026-12-18T20:20:00+00:00","end":"2026-12-18T21:00:00+00:00","title":"Sira wa Massar","live":true},
 {"id":"620bea3e34e7","date":"2026-12-18","start":"2026-12-18T21:00:00+00:00","end":"2026-12-18T22:05:00+00:00","title":"Al Bahit"},
 {"id":"2bcc2eecaa4f","date":"2026-12-18","start":"2026-12-18T22:05:00+00:00","end":"2026-12-18T22:35:00+00:00","title":"aklam wa alwan"},
 {"id":"07ae9937e18b","date":"2026-12-18","start":"2026-12-18T22:35:00+00:00","end":"2026-12-18T23:15:00+00:00","title":"Moubdiounes"},

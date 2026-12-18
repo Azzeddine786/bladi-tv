@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T12:55:59Z",
+  "generatedAt": "2026-12-18T22:07:39Z",
   "run": {
-    "startedAt": "2026-12-18T12:55:59Z",
+    "startedAt": "2026-12-18T22:07:39Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -25,28 +25,27 @@
       "httpStatus": 200,
       "dayTabs": 10,
       "dayPanes": 10,
-      "entries": 399,
-      "programmes": 211,
+      "entries": 396,
+      "programmes": 396,
       "unknownEnd": 1,
       "tabDates": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ],
       "parseMethod": "time-reset",
       "usedFallbackUrl": false,
       "error": null,
       "reasons": [],
       "warnings": [
-        "day panes inferred from the clock: the page structure offers no per-day container",
-        "188 programme(s) outside the retention window dropped"
+        "day panes inferred from the clock: the page structure offers no per-day container"
       ]
     },
     {
