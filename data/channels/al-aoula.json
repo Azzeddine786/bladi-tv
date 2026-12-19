@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-18T22:07:39Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-19T05:23:31Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"344dcdb29f26","date":"2026-12-18","start":"2026-12-18T07:00:00+00:00","end":"2026-12-18T07:05:00+00:00","title":"Hymne National + Coran","category":"Saint coran"},
 {"id":"526890de4a1e","date":"2026-12-18","start":"2026-12-18T07:05:00+00:00","end":"2026-12-18T07:10:00+00:00","title":"Météo","category":"Météo"},
@@ -72,7 +72,7 @@
 {"id":"81483a43dbc9","date":"2026-12-19","start":"2026-12-19T23:30:00+00:00","end":"2026-12-19T23:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"cb57ec2bfd17","date":"2026-12-19","start":"2026-12-19T23:50:00+00:00","end":"2026-12-20T00:20:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"aad3062a29da","date":"2026-12-20","start":"2026-12-20T00:20:00+00:00","end":"2026-12-20T01:20:00+00:00","title":"45 Dakika"},
-{"id":"39e446659ccc","date":"2026-12-20","start":"2026-12-20T01:20:00+00:00","end":"2026-12-20T02:00:00+00:00","title":"Men Souk lSouk"},
+{"id":"39e446659ccc","date":"2026-12-20","start":"2026-12-20T01:20:00+00:00","end":"2026-12-20T02:00:00+00:00","title":"Men Souk lSouk","live":true},
 {"id":"eaf41b579d5b","date":"2026-12-20","start":"2026-12-20T02:00:00+00:00","end":"2026-12-20T03:00:00+00:00","title":"Dounia Douara"},
 {"id":"2461d5e6fb8b","date":"2026-12-20","start":"2026-12-20T03:00:00+00:00","end":"2026-12-20T03:30:00+00:00","title":"Documentaire amazigh","category":"Documentaire"},
 {"id":"4e360aab34f1","date":"2026-12-20","start":"2026-12-20T03:30:00+00:00","end":"2026-12-20T04:00:00+00:00","title":"Documentaire amazigh","category":"Documentaire"},

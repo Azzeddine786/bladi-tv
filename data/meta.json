@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:07:39Z",
-  "lastSuccessfulUpdate": "2026-12-18T22:07:39Z",
-  "contentGeneratedAt": "2026-12-18T22:07:39Z",
-  "dataVersion": "sha256:3bd6e9f222595bbe3a4b2a97411bd85e7abdf0277f7c31ad71be501e5a664399",
+  "generatedAt": "2026-12-19T05:23:31Z",
+  "lastSuccessfulUpdate": "2026-12-19T05:23:31Z",
+  "contentGeneratedAt": "2026-12-19T05:23:31Z",
+  "dataVersion": "sha256:f86f037c02db7675c92bee9002ed40abf80905fd4eab2777b4fc817b7c4edae2",
   "timezone": "Africa/Casablanca",
   "source": "https://www.snrt.ma/",
   "files": {
     "epg": {
       "path": "epg.json",
-      "bytes": 186330,
-      "sha256": "53b7b741d683393cc3026b071d9cb7feb5b4f08fbc8b8b702a2fe40ff8b371d7"
+      "bytes": 182219,
+      "sha256": "a8c7f5aef2b68ef63fcf810880d8d10c9b780df5846f4f0323984472956c5f21"
     },
     "channels": {
       "al-aoula": {
         "path": "channels/al-aoula.json",
-        "bytes": 58307,
-        "sha256": "0efde3e6b4041199799beda8390ce9bf18de00bcdbe9848084edeb0c4ce63ca2"
+        "bytes": 58319,
+        "sha256": "5702aa36e861e7f3c744488c8a50a5c9def63076abca0189e8c2e8db069375cc"
       },
       "arryadia": {
         "path": "channels/arryadia.json",
         "bytes": 537,
-        "sha256": "6abf8c0a0f152cfd6d5902621d9df20b29fada03e848448e6ba6c986708b7bae"
+        "sha256": "3d164a2b0c242bd9e3d2b4e1cdb0437d5ad25c6e1eae6bca35a62b330d7b05df"
       },
       "tamazight": {
         "path": "channels/tamazight.json",
-        "bytes": 19423,
-        "sha256": "069b9c0e632fe7776aa139dd1a9a8ea4515707761f4f41fecf535f09cce50bbb"
+        "bytes": 15312,
+        "sha256": "91bd33ddcab2ca2c94d8c69f5ebb2631d9ed44914ec8a4a540a0b56f09e86529"
       },
       "athaqafia": {
         "path": "channels/athaqafia.json",
-        "bytes": 26004,
-        "sha256": "f50554aa6f6976e5e26fa82e8f779e0892ec6a3371cb00ad296743fb430f07cd"
+        "bytes": 25992,
+        "sha256": "fff364d9cc7189edfb6248903c3c0e88b6f7c891fc4123a3feccfab83bdd4d04"
       },
       "al-maghribia": {
         "path": "channels/al-maghribia.json",
         "bytes": 550,
-        "sha256": "7aec2ef9cf46423c55c033bd1f45388b12376d33dd069a9b1497604589407906"
+        "sha256": "27c2d8cc5efacf3c8017c7cc609b693648d1589a5ae77ff212c9ff3317501a5a"
       },
       "assadissa": {
         "path": "channels/assadissa.json",
         "bytes": 75064,
-        "sha256": "037a6ce0654e671447af862c40be1ad067afecbae7f6ab056e541e5d12a888e4"
+        "sha256": "4876820ca5c115e688f5e131aa07d248b0ba3a7d98107dcdcd516871bd55a604"
       },
       "aflam-tv": {
         "path": "channels/aflam-tv.json",
         "bytes": 418,
-        "sha256": "69b9cd3821241be617661b063832372a5af1ec93fd9dd4698178912c14eb536d"
+        "sha256": "93848591220420c009875a7598294e2ba6db8f7fb2941786baa1acb1bbba3b7b"
       },
       "laayoune-tv": {
         "path": "channels/laayoune-tv.json",
         "bytes": 8421,
-        "sha256": "22f9c56e49737e25e751d7155d8c6bd99c30da9de2be02ea590adb0efa04c6f1"
+        "sha256": "81ac238b5dffa522321d6c6d95f3f76b36cbc60a95c05a8783cdf1c5256b5829"
       }
     }
   },
@@ -62,7 +62,7 @@
       "programmes": 396,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-18T22:07:39Z",
+      "lastSuccess": "2026-12-19T05:23:31Z",
       "message": null
     },
     "arryadia": {
@@ -77,10 +77,10 @@
     "tamazight": {
       "name": "Tamazight",
       "status": "ok",
-      "programmes": 138,
-      "firstDate": "2026-12-16",
+      "programmes": 108,
+      "firstDate": "2026-12-17",
       "lastDate": "2026-12-21",
-      "lastSuccess": "2026-12-18T22:07:39Z",
+      "lastSuccess": "2026-12-19T05:23:31Z",
       "message": null
     },
     "athaqafia": {
@@ -89,7 +89,7 @@
       "programmes": 184,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-27",
-      "lastSuccess": "2026-12-18T22:07:39Z",
+      "lastSuccess": "2026-12-19T05:23:31Z",
       "message": null
     },
     "al-maghribia": {
@@ -107,7 +107,7 @@
       "programmes": 511,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-18T22:07:39Z",
+      "lastSuccess": "2026-12-19T05:23:31Z",
       "message": null
     },
     "aflam-tv": {
@@ -125,7 +125,7 @@
       "programmes": 58,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-18T22:07:39Z",
+      "lastSuccess": "2026-12-19T05:23:31Z",
       "message": null
     }
   }
