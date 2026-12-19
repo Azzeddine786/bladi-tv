@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-19T05:23:31Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-19T21:26:42Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"aa78a433b202","date":"2026-12-18","start":"2026-12-18T12:02:00+00:00","end":"2026-12-18T12:04:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"c72dd81f0b7e","date":"2026-12-18","start":"2026-12-18T12:04:00+00:00","end":"2026-12-18T12:50:00+00:00","title":"Atlas al maghrib"},
@@ -31,7 +31,7 @@
 {"id":"86b28fa01899","date":"2026-12-19","start":"2026-12-19T16:50:00+00:00","end":"2026-12-19T17:20:00+00:00","title":"Zamane Attakafa"},
 {"id":"eb9bde01a551","date":"2026-12-19","start":"2026-12-19T17:20:00+00:00","end":"2026-12-19T18:10:00+00:00","title":"Al Bahit"},
 {"id":"752bcdc7edae","date":"2026-12-19","start":"2026-12-19T18:10:00+00:00","end":"2026-12-19T19:00:00+00:00","title":"roya"},
-{"id":"e7833abdda58","date":"2026-12-19","start":"2026-12-19T19:00:00+00:00","end":"2026-12-19T19:45:00+00:00","title":"Marrou min houna"},
+{"id":"e7833abdda58","date":"2026-12-19","start":"2026-12-19T19:00:00+00:00","end":"2026-12-19T19:45:00+00:00","title":"Marrou min houna","live":true},
 {"id":"c729ec85d086","date":"2026-12-19","start":"2026-12-19T19:45:00+00:00","end":"2026-12-19T20:40:00+00:00","title":"tadkirat cinema"},
 {"id":"ef7f9d317e3e","date":"2026-12-19","start":"2026-12-19T20:40:00+00:00","end":"2026-12-19T21:30:00+00:00","title":"matahif wa atar"},
 {"id":"5a59cb44a53c","date":"2026-12-19","start":"2026-12-19T21:30:00+00:00","end":"2026-12-19T22:25:00+00:00","title":"Li Nikach"},

@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-19T05:23:31Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-19T21:26:42Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"dc021d7eeecc","date":"2026-12-17","start":"2026-12-17T00:30:00+00:00","end":"2026-12-17T01:00:00+00:00","title":"JT+meteo","category":"Journal"},
 {"id":"753ba38796dd","date":"2026-12-17","start":"2026-12-17T01:00:00+00:00","end":"2026-12-17T02:30:00+00:00","title":"film"},
@@ -70,7 +70,7 @@
 {"id":"ed995a2eb295","date":"2026-12-19","start":"2026-12-19T18:00:00+00:00","end":"2026-12-19T18:15:00+00:00","title":"JT","category":"Journal"},
 {"id":"8cd83d8d492f","date":"2026-12-19","start":"2026-12-19T18:15:00+00:00","end":"2026-12-19T19:15:00+00:00","title":"tawanza"},
 {"id":"c954e6ba1f32","date":"2026-12-19","start":"2026-12-19T19:15:00+00:00","end":"2026-12-19T19:30:00+00:00","title":"amiri"},
-{"id":"4bcab7b8e71a","date":"2026-12-19","start":"2026-12-19T19:30:00+00:00","end":"2026-12-19T20:15:00+00:00","title":"chabab mag"},
+{"id":"4bcab7b8e71a","date":"2026-12-19","start":"2026-12-19T19:30:00+00:00","end":"2026-12-19T20:15:00+00:00","title":"chabab mag","live":true},
 {"id":"f18c8cbef061","date":"2026-12-19","start":"2026-12-19T20:15:00+00:00","end":"2026-12-19T20:30:00+00:00","title":"MRE"},
 {"id":"24245b739b7f","date":"2026-12-19","start":"2026-12-19T20:30:00+00:00","end":"2026-12-19T21:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"48ec848c7a0f","date":"2026-12-19","start":"2026-12-19T21:00:00+00:00","end":"2026-12-19T22:30:00+00:00","title":"tamaghran gh"},
@@ -78,7 +78,7 @@
 {"id":"b7562a3a2908","date":"2026-12-19","start":"2026-12-19T23:00:00+00:00","end":"2026-12-19T23:30:00+00:00","title":"panorama"},
 {"id":"391546e8ac1a","date":"2026-12-19","start":"2026-12-19T23:30:00+00:00","end":"2026-12-20T00:30:00+00:00","title":"wellcome"},
 {"id":"d5f312d50a53","date":"2026-12-20","start":"2026-12-20T00:30:00+00:00","end":"2026-12-20T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
-{"id":"8eddf63c4506","date":"2026-12-20","start":"2026-12-20T01:00:00+00:00","end":"2026-12-20T02:30:00+00:00","title":"film","live":true},
+{"id":"8eddf63c4506","date":"2026-12-20","start":"2026-12-20T01:00:00+00:00","end":"2026-12-20T02:30:00+00:00","title":"film"},
 {"id":"125228e7fce5","date":"2026-12-20","start":"2026-12-20T02:30:00+00:00","title":"tamawaytte"},
 {"id":"48e60f063f3f","date":"2026-12-20","start":"2026-12-20T12:00:00+00:00","end":"2026-12-20T12:05:00+00:00","title":"Début des émissions"},
 {"id":"7fad0c3db06b","date":"2026-12-20","start":"2026-12-20T12:05:00+00:00","end":"2026-12-20T12:15:00+00:00","title":"kalam al kalbe"},
