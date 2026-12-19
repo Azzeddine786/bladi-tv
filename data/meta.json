@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:23:31Z",
-  "lastSuccessfulUpdate": "2026-12-19T05:23:31Z",
+  "generatedAt": "2026-12-19T12:25:07Z",
+  "lastSuccessfulUpdate": "2026-12-19T12:25:07Z",
   "contentGeneratedAt": "2026-12-19T05:23:31Z",
   "dataVersion": "sha256:f86f037c02db7675c92bee9002ed40abf80905fd4eab2777b4fc817b7c4edae2",
   "timezone": "Africa/Casablanca",
@@ -62,7 +62,7 @@
       "programmes": 396,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-19T05:23:31Z",
+      "lastSuccess": "2026-12-19T12:25:07Z",
       "message": null
     },
     "arryadia": {
@@ -80,7 +80,7 @@
       "programmes": 108,
       "firstDate": "2026-12-17",
       "lastDate": "2026-12-21",
-      "lastSuccess": "2026-12-19T05:23:31Z",
+      "lastSuccess": "2026-12-19T12:25:07Z",
       "message": null
     },
     "athaqafia": {
@@ -89,7 +89,7 @@
       "programmes": 184,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-27",
-      "lastSuccess": "2026-12-19T05:23:31Z",
+      "lastSuccess": "2026-12-19T12:25:07Z",
       "message": null
     },
     "al-maghribia": {
@@ -107,7 +107,7 @@
       "programmes": 511,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-19T05:23:31Z",
+      "lastSuccess": "2026-12-19T12:25:07Z",
       "message": null
     },
     "aflam-tv": {
@@ -125,7 +125,7 @@
       "programmes": 58,
       "firstDate": "2026-12-18",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-19T05:23:31Z",
+      "lastSuccess": "2026-12-19T12:25:07Z",
       "message": null
     }
   }
