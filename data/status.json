@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:31:30Z",
+  "generatedAt": "2026-12-20T21:43:52Z",
   "run": {
-    "startedAt": "2026-12-20T12:31:30Z",
+    "startedAt": "2026-12-20T21:43:52Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -9,7 +9,7 @@
     "robots": {
       "https://www.snrt.ma": "robots.txt read"
     },
-    "durationSeconds": 10.9,
+    "durationSeconds": 12.1,
     "ok": true,
     "publishedNewData": true
   },
