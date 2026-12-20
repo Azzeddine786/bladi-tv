@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T05:13:32Z",
+  "generatedAt": "2026-12-20T12:31:30Z",
   "run": {
-    "startedAt": "2026-12-20T05:13:32Z",
+    "startedAt": "2026-12-20T12:31:30Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -9,7 +9,7 @@
     "robots": {
       "https://www.snrt.ma": "robots.txt read"
     },
-    "durationSeconds": 252.1,
+    "durationSeconds": 10.9,
     "ok": true,
     "publishedNewData": true
   },
@@ -19,21 +19,34 @@
       "id": "al-aoula",
       "name": "Al Aoula",
       "sourceUrl": "https://www.snrt.ma/fr/programmes/alaoula",
-      "extraction": "error",
-      "decision": "kept_previous",
-      "note": "ConnectionError: HTTPSConnectionPool(host='www.snrt.ma', port=443): Max retries exceeded with url: /fr/programmes/alaoula (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.snrt.ma', port=443): Read timed out. (read timeout=30)\"))",
-      "httpStatus": null,
-      "dayTabs": 0,
-      "dayPanes": 0,
-      "entries": 0,
-      "programmes": 0,
-      "unknownEnd": 0,
-      "tabDates": [],
-      "parseMethod": null,
+      "extraction": "ok",
+      "decision": "published",
+      "note": null,
+      "httpStatus": 200,
+      "dayTabs": 10,
+      "dayPanes": 10,
+      "entries": 396,
+      "programmes": 396,
+      "unknownEnd": 1,
+      "tabDates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "parseMethod": "time-reset",
       "usedFallbackUrl": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.snrt.ma', port=443): Max retries exceeded with url: /fr/programmes/alaoula (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.snrt.ma', port=443): Read timed out. (read timeout=30)\"))",
+      "error": null,
       "reasons": [],
-      "warnings": []
+      "warnings": [
+        "day panes inferred from the clock: the page structure offers no per-day container"
+      ]
     },
     {
       "id": "arryadia",

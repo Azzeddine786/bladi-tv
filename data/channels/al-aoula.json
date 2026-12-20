@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-20T05:13:32Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-20T12:31:30Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"344dcdb29f26","date":"2026-12-18","start":"2026-12-18T07:00:00+00:00","end":"2026-12-18T07:05:00+00:00","title":"Hymne National + Coran","category":"Saint coran"},
 {"id":"526890de4a1e","date":"2026-12-18","start":"2026-12-18T07:05:00+00:00","end":"2026-12-18T07:10:00+00:00","title":"Météo","category":"Météo"},
@@ -64,11 +64,11 @@
 {"id":"7137169be582","date":"2026-12-19","start":"2026-12-19T18:30:00+00:00","end":"2026-12-19T18:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"2ecc2fef3eee","date":"2026-12-19","start":"2026-12-19T18:50:00+00:00","end":"2026-12-19T19:00:00+00:00","title":"Shiha labass"},
 {"id":"020cfef3f1a8","date":"2026-12-19","start":"2026-12-19T19:00:00+00:00","end":"2026-12-19T19:10:00+00:00","title":"STAND UP"},
-{"id":"08520d138c28","date":"2026-12-19","start":"2026-12-19T19:10:00+00:00","end":"2026-12-19T19:45:00+00:00","title":"LHAJ TAHER","live":true},
+{"id":"08520d138c28","date":"2026-12-19","start":"2026-12-19T19:10:00+00:00","end":"2026-12-19T19:45:00+00:00","title":"LHAJ TAHER"},
 {"id":"0ae97e446c3c","date":"2026-12-19","start":"2026-12-19T19:45:00+00:00","end":"2026-12-19T20:30:00+00:00","title":"LHAJ TAHER"},
 {"id":"eaf0a367e23e","date":"2026-12-19","start":"2026-12-19T20:30:00+00:00","end":"2026-12-19T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"c399d21ee422","date":"2026-12-19","start":"2026-12-19T21:20:00+00:00","end":"2026-12-19T21:30:00+00:00","title":"Météo","category":"Météo"},
-{"id":"453835fd95cf","date":"2026-12-19","start":"2026-12-19T21:30:00+00:00","end":"2026-12-19T23:30:00+00:00","title":"Stand up - Primes"},
+{"id":"453835fd95cf","date":"2026-12-19","start":"2026-12-19T21:30:00+00:00","end":"2026-12-19T23:30:00+00:00","title":"Stand up - Primes","live":true},
 {"id":"81483a43dbc9","date":"2026-12-19","start":"2026-12-19T23:30:00+00:00","end":"2026-12-19T23:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"cb57ec2bfd17","date":"2026-12-19","start":"2026-12-19T23:50:00+00:00","end":"2026-12-20T00:20:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"aad3062a29da","date":"2026-12-20","start":"2026-12-20T00:20:00+00:00","end":"2026-12-20T01:20:00+00:00","title":"45 Dakika"},
