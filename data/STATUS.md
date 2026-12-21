@@ -1,6 +1,6 @@
 # SNRT EPG - status of the last run
 
-- Run at: `2026-12-21T05:49:50Z` (schedule)
+- Run at: `2026-12-21T15:39:48Z` (schedule)
 - Result: **OK - data published**
 - Time zone: Africa/Casablanca, UTC offset now `+00:00` (tz database: pypi-tzdata 2026f)
 

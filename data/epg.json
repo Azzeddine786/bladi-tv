@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-21T05:49:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-21T15:39:48Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"4dd8573dc58d","date":"2026-12-19","start":"2026-12-19T00:00:00+00:00","end":"2026-12-19T00:35:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"ef53c9116ac2","date":"2026-12-19","start":"2026-12-19T00:35:00+00:00","end":"2026-12-19T01:15:00+00:00","title":"Moumou iniya"},
@@ -78,7 +78,7 @@
 {"id":"79b3be2004ce","date":"2026-12-20","start":"2026-12-20T20:30:00+00:00","end":"2026-12-20T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"9f2a50389b75","date":"2026-12-20","start":"2026-12-20T21:20:00+00:00","end":"2026-12-20T21:30:00+00:00","title":"Météo","category":"Météo"},
 {"id":"75b33f99866d","date":"2026-12-20","start":"2026-12-20T21:30:00+00:00","end":"2026-12-20T22:50:00+00:00","title":"Moudawala"},
-{"id":"5081eebbad42","date":"2026-12-20","start":"2026-12-20T22:50:00+00:00","end":"2026-12-20T23:50:00+00:00","title":"Ichaa Mamlaka","live":true},
+{"id":"5081eebbad42","date":"2026-12-20","start":"2026-12-20T22:50:00+00:00","end":"2026-12-20T23:50:00+00:00","title":"Ichaa Mamlaka"},
 {"id":"35613951d1e4","date":"2026-12-20","start":"2026-12-20T23:50:00+00:00","end":"2026-12-21T00:10:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"e53d73d597e6","date":"2026-12-21","start":"2026-12-21T00:10:00+00:00","end":"2026-12-21T00:40:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"00e0dd2b652e","date":"2026-12-21","start":"2026-12-21T00:40:00+00:00","end":"2026-12-21T00:55:00+00:00","title":"Qahwa nes nes"},
@@ -107,7 +107,7 @@
 {"id":"0cf102eea335","date":"2026-12-21","start":"2026-12-21T14:00:00+00:00","end":"2026-12-21T14:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"0e6b4ca05b7b","date":"2026-12-21","start":"2026-12-21T14:20:00+00:00","end":"2026-12-21T14:40:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"87656c3e4550","date":"2026-12-21","start":"2026-12-21T14:40:00+00:00","end":"2026-12-21T15:00:00+00:00","title":"Al Malhoune"},
-{"id":"e1547b7f872a","date":"2026-12-21","start":"2026-12-21T15:00:00+00:00","end":"2026-12-21T18:00:00+00:00","title":"Parlement"},
+{"id":"e1547b7f872a","date":"2026-12-21","start":"2026-12-21T15:00:00+00:00","end":"2026-12-21T18:00:00+00:00","title":"Parlement","live":true},
 {"id":"a31c7b66a0cf","date":"2026-12-21","start":"2026-12-21T18:00:00+00:00","end":"2026-12-21T18:15:00+00:00","title":"Qahwa nes nes"},
 {"id":"8989c3ba1016","date":"2026-12-21","start":"2026-12-21T18:15:00+00:00","end":"2026-12-21T18:30:00+00:00","title":"Qahwa nes nes"},
 {"id":"ef738a30ecdc","date":"2026-12-21","start":"2026-12-21T18:30:00+00:00","end":"2026-12-21T18:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
@@ -460,7 +460,7 @@
 {"id":"f474ac1d7737","date":"2026-12-20","start":"2026-12-20T20:10:00+00:00","end":"2026-12-20T21:05:00+00:00","title":"Sira wa Massar"},
 {"id":"4eba33133a78","date":"2026-12-20","start":"2026-12-20T21:05:00+00:00","end":"2026-12-20T21:30:00+00:00","title":"aklam wa alwan"},
 {"id":"d1d56735720d","date":"2026-12-20","start":"2026-12-20T21:30:00+00:00","end":"2026-12-20T23:00:00+00:00","title":"film"},
-{"id":"c79e9eb0d23b","date":"2026-12-20","start":"2026-12-20T23:00:00+00:00","end":"2026-12-20T23:55:00+00:00","title":"Atlas al maghrib","live":true},
+{"id":"c79e9eb0d23b","date":"2026-12-20","start":"2026-12-20T23:00:00+00:00","end":"2026-12-20T23:55:00+00:00","title":"Atlas al maghrib"},
 {"id":"84722263eeaf","date":"2026-12-20","start":"2026-12-20T23:55:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"02c58301fcef","date":"2026-12-21","start":"2026-12-21T12:02:00+00:00","end":"2026-12-21T12:07:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"7912ec04bb6a","date":"2026-12-21","start":"2026-12-21T12:07:00+00:00","end":"2026-12-21T12:34:00+00:00","title":"Moubdiounes"},
@@ -468,7 +468,7 @@
 {"id":"d404ef215bb8","date":"2026-12-21","start":"2026-12-21T12:53:00+00:00","end":"2026-12-21T13:46:00+00:00","title":"Bladi"},
 {"id":"d4d4936e55d2","date":"2026-12-21","start":"2026-12-21T13:46:00+00:00","end":"2026-12-21T14:23:00+00:00","title":"émission spécial"},
 {"id":"fd18ca8841a6","date":"2026-12-21","start":"2026-12-21T14:23:00+00:00","end":"2026-12-21T15:19:00+00:00","title":"Bent Bladi"},
-{"id":"f961e528c921","date":"2026-12-21","start":"2026-12-21T15:19:00+00:00","end":"2026-12-21T16:00:00+00:00","title":"Ecologica"},
+{"id":"f961e528c921","date":"2026-12-21","start":"2026-12-21T15:19:00+00:00","end":"2026-12-21T16:00:00+00:00","title":"Ecologica","live":true},
 {"id":"e3cc994f5802","date":"2026-12-21","start":"2026-12-21T16:00:00+00:00","end":"2026-12-21T16:47:00+00:00","title":"rewade"},
 {"id":"6bb68b2e22ee","date":"2026-12-21","start":"2026-12-21T16:47:00+00:00","end":"2026-12-21T17:24:00+00:00","title":"Afak"},
 {"id":"a9bee60828ff","date":"2026-12-21","start":"2026-12-21T17:24:00+00:00","end":"2026-12-21T18:18:00+00:00","title":"émission spécial"},

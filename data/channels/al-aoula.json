@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-21T05:49:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-21T15:39:48Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"4dd8573dc58d","date":"2026-12-19","start":"2026-12-19T00:00:00+00:00","end":"2026-12-19T00:35:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"ef53c9116ac2","date":"2026-12-19","start":"2026-12-19T00:35:00+00:00","end":"2026-12-19T01:15:00+00:00","title":"Moumou iniya"},
@@ -78,7 +78,7 @@
 {"id":"79b3be2004ce","date":"2026-12-20","start":"2026-12-20T20:30:00+00:00","end":"2026-12-20T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"9f2a50389b75","date":"2026-12-20","start":"2026-12-20T21:20:00+00:00","end":"2026-12-20T21:30:00+00:00","title":"Météo","category":"Météo"},
 {"id":"75b33f99866d","date":"2026-12-20","start":"2026-12-20T21:30:00+00:00","end":"2026-12-20T22:50:00+00:00","title":"Moudawala"},
-{"id":"5081eebbad42","date":"2026-12-20","start":"2026-12-20T22:50:00+00:00","end":"2026-12-20T23:50:00+00:00","title":"Ichaa Mamlaka","live":true},
+{"id":"5081eebbad42","date":"2026-12-20","start":"2026-12-20T22:50:00+00:00","end":"2026-12-20T23:50:00+00:00","title":"Ichaa Mamlaka"},
 {"id":"35613951d1e4","date":"2026-12-20","start":"2026-12-20T23:50:00+00:00","end":"2026-12-21T00:10:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"e53d73d597e6","date":"2026-12-21","start":"2026-12-21T00:10:00+00:00","end":"2026-12-21T00:40:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"00e0dd2b652e","date":"2026-12-21","start":"2026-12-21T00:40:00+00:00","end":"2026-12-21T00:55:00+00:00","title":"Qahwa nes nes"},
@@ -107,7 +107,7 @@
 {"id":"0cf102eea335","date":"2026-12-21","start":"2026-12-21T14:00:00+00:00","end":"2026-12-21T14:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"0e6b4ca05b7b","date":"2026-12-21","start":"2026-12-21T14:20:00+00:00","end":"2026-12-21T14:40:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"87656c3e4550","date":"2026-12-21","start":"2026-12-21T14:40:00+00:00","end":"2026-12-21T15:00:00+00:00","title":"Al Malhoune"},
-{"id":"e1547b7f872a","date":"2026-12-21","start":"2026-12-21T15:00:00+00:00","end":"2026-12-21T18:00:00+00:00","title":"Parlement"},
+{"id":"e1547b7f872a","date":"2026-12-21","start":"2026-12-21T15:00:00+00:00","end":"2026-12-21T18:00:00+00:00","title":"Parlement","live":true},
 {"id":"a31c7b66a0cf","date":"2026-12-21","start":"2026-12-21T18:00:00+00:00","end":"2026-12-21T18:15:00+00:00","title":"Qahwa nes nes"},
 {"id":"8989c3ba1016","date":"2026-12-21","start":"2026-12-21T18:15:00+00:00","end":"2026-12-21T18:30:00+00:00","title":"Qahwa nes nes"},
 {"id":"ef738a30ecdc","date":"2026-12-21","start":"2026-12-21T18:30:00+00:00","end":"2026-12-21T18:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
