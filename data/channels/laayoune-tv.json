@@ -1,10 +1,5 @@
-{"schemaVersion":1,"generatedAt":"2026-12-20T21:43:52Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-21T05:49:50Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
-{"id":"9e8b76d314aa","date":"2026-12-18","start":"2026-12-18T22:00:00+00:00","end":"2026-12-18T22:15:00+00:00","title":"Hiraf watohaf"},
-{"id":"726a0951f0d2","date":"2026-12-18","start":"2026-12-18T22:15:00+00:00","end":"2026-12-18T22:30:00+00:00","title":"Bismilahi lahi namdah"},
-{"id":"86f13a6a3322","date":"2026-12-18","start":"2026-12-18T22:30:00+00:00","end":"2026-12-18T23:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"1c4e101f6e42","date":"2026-12-18","start":"2026-12-18T23:00:00+00:00","end":"2026-12-18T23:30:00+00:00","title":"TOURATHAK LAK"},
-{"id":"8267f2c46c93","date":"2026-12-18","start":"2026-12-18T23:30:00+00:00","end":"2026-12-19T00:00:00+00:00","title":"Safar wa istikchaf aabra assahrae"},
 {"id":"057bdb82c108","date":"2026-12-19","start":"2026-12-19T00:00:00+00:00","end":"2026-12-19T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
 {"id":"fd05e11e0ef1","date":"2026-12-19","start":"2026-12-19T00:30:00+00:00","title":"amdah"},
 {"id":"32ccdb19c15e","date":"2026-12-19","start":"2026-12-19T22:00:00+00:00","end":"2026-12-19T22:30:00+00:00","title":"Konoz Mina Sahra"},
