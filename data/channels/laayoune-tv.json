@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-22T14:15:31Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-22T23:14:25Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
 {"id":"8ce5409fd00b","date":"2026-12-20","start":"2026-12-20T00:00:00+00:00","end":"2026-12-20T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
 {"id":"107b37a18d60","date":"2026-12-20","start":"2026-12-20T00:30:00+00:00","title":"amdah"},
@@ -14,7 +14,7 @@
 {"id":"f3b568dd831d","date":"2026-12-21","start":"2026-12-21T23:30:00+00:00","end":"2026-12-22T00:00:00+00:00","title":"Safar wa istikchaf aabra assahrae"},
 {"id":"211c344f1246","date":"2026-12-22","start":"2026-12-22T00:00:00+00:00","end":"2026-12-22T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
 {"id":"3fad7f0a0263","date":"2026-12-22","start":"2026-12-22T00:30:00+00:00","title":"amdah"},
-{"id":"d86be9954e60","date":"2026-12-22","start":"2026-12-22T22:00:00+00:00","end":"2026-12-22T22:30:00+00:00","title":"Konoz Mina Sahra"},
+{"id":"d86be9954e60","date":"2026-12-22","start":"2026-12-22T22:00:00+00:00","end":"2026-12-22T22:30:00+00:00","title":"Konoz Mina Sahra","live":true},
 {"id":"2281e8d10c8b","date":"2026-12-22","start":"2026-12-22T22:30:00+00:00","end":"2026-12-22T23:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"1ca12a3e240a","date":"2026-12-22","start":"2026-12-22T23:00:00+00:00","end":"2026-12-22T23:30:00+00:00","title":"Maa naha"},
 {"id":"73ad2c335148","date":"2026-12-22","start":"2026-12-22T23:30:00+00:00","end":"2026-12-23T00:00:00+00:00","title":"Amnir"},
