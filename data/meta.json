@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T00:45:08Z",
-  "lastSuccessfulUpdate": "2026-12-22T00:45:08Z",
-  "contentGeneratedAt": "2026-12-22T00:45:08Z",
-  "dataVersion": "sha256:b0b6415bb14c332016ae2a3a8e1e0efbab1a69ae85891e467954af0d4e662108",
+  "generatedAt": "2026-12-22T14:15:31Z",
+  "lastSuccessfulUpdate": "2026-12-22T14:15:31Z",
+  "contentGeneratedAt": "2026-12-22T14:15:31Z",
+  "dataVersion": "sha256:ef91125d5709e06fb8b4f7183265c604bf1cf33134bb77690a6708c09bab5340",
   "timezone": "Africa/Casablanca",
   "source": "https://www.snrt.ma/",
   "files": {
     "epg": {
       "path": "epg.json",
-      "bytes": 137041,
-      "sha256": "6754da3edb005b968b3838fce3b237ff0fdd1ccf450e1a147d53261181fa7ad9"
+      "bytes": 137027,
+      "sha256": "5329267a0f30bb08faedb4b15d362bf7dea9b769b8b187fa85219a300aafe404"
     },
     "channels": {
       "al-aoula": {
         "path": "channels/al-aoula.json",
-        "bytes": 47949,
-        "sha256": "bb1378c7f16d4934f0553cb1e899b7e860d30a8cee768e933407a59118044a6e"
+        "bytes": 47947,
+        "sha256": "62f9a09eb1e2fbe8e8c7e54655b903167e4e2b89bdbe7707d7ad57590dfc7861"
       },
       "arryadia": {
         "path": "channels/arryadia.json",
         "bytes": 537,
-        "sha256": "08b28b378668e69c42985f0590d66b3305e43213e0ad2129c0f3f6e8bbf33c71"
+        "sha256": "db40a4ac9486cc816cfdcd52333a84d21f1ad2e9ccb0466b421de45ac3f310b1"
       },
       "tamazight": {
         "path": "channels/tamazight.json",
         "bytes": 540,
-        "sha256": "af5adb675baec7d936dd12854e4a8ba103865f3315a7ee62e4bb6b49abff3abb"
+        "sha256": "8a448272b1f6f885c865c6a62a543df3748587bf105f914e14602102273a861d"
       },
       "athaqafia": {
         "path": "channels/athaqafia.json",
         "bytes": 20589,
-        "sha256": "4d253312510528cf1068e094e4a5738c3db946db993d8a094dcdc51abcb542bd"
+        "sha256": "308455e359d3033dc80bd0a4dd381b2072abc169da711aa6537803eda3ff0bc8"
       },
       "al-maghribia": {
         "path": "channels/al-maghribia.json",
         "bytes": 550,
-        "sha256": "4e7210e8c1e6a194d8f9124aa899147b98a82144d6df9b5920b5c91c5c4c657f"
+        "sha256": "43ec51be6b8b474f6303c5234a73e3a096b373d361fcb4f5a4b99fc9fa24cc91"
       },
       "assadissa": {
         "path": "channels/assadissa.json",
         "bytes": 61959,
-        "sha256": "7cc48a91b5875fa9f98405c8f166835cc6565b11b94e90347aa82dcb684452be"
+        "sha256": "e59dbdecc7b9140a0c829fc57f658d84e8c22d2a68e4c8d80d0e5433e50c9ba0"
       },
       "aflam-tv": {
         "path": "channels/aflam-tv.json",
         "bytes": 418,
-        "sha256": "e1d21c074f97cdde44ca1fa0adda398a87e34eedaba17cd4a4e0cd54efe87f7e"
+        "sha256": "057e62e4427b7707e83fae3e79eb05783bdb54a03cc1ef1368aa85afe485f66c"
       },
       "laayoune-tv": {
         "path": "channels/laayoune-tv.json",
-        "bytes": 6893,
-        "sha256": "497b8d4d09ee5355595f1e921f267d7922dd2e32e5f8d67d0a0d000447e2dafe"
+        "bytes": 6881,
+        "sha256": "87c52d73ccb025845f60ebaf970a0a4cef10d59f5a445b6d563dd72cb6d3ca24"
       }
     }
   },
@@ -62,7 +62,7 @@
       "programmes": 325,
       "firstDate": "2026-12-20",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-22T00:45:08Z",
+      "lastSuccess": "2026-12-22T14:15:31Z",
       "message": null
     },
     "arryadia": {
@@ -89,7 +89,7 @@
       "programmes": 145,
       "firstDate": "2026-12-20",
       "lastDate": "2026-12-27",
-      "lastSuccess": "2026-12-22T00:45:08Z",
+      "lastSuccess": "2026-12-22T14:15:31Z",
       "message": null
     },
     "al-maghribia": {
@@ -107,7 +107,7 @@
       "programmes": 421,
       "firstDate": "2026-12-20",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-22T00:45:08Z",
+      "lastSuccess": "2026-12-22T14:15:31Z",
       "message": null
     },
     "aflam-tv": {
@@ -125,7 +125,7 @@
       "programmes": 47,
       "firstDate": "2026-12-20",
       "lastDate": "2026-12-28",
-      "lastSuccess": "2026-12-22T00:45:08Z",
+      "lastSuccess": "2026-12-22T14:15:31Z",
       "message": null
     }
   }
