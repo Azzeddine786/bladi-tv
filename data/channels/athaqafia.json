@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-23T13:57:48Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-23T23:08:59Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"02c58301fcef","date":"2026-12-21","start":"2026-12-21T12:02:00+00:00","end":"2026-12-21T12:07:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"7912ec04bb6a","date":"2026-12-21","start":"2026-12-21T12:07:00+00:00","end":"2026-12-21T12:34:00+00:00","title":"Moubdiounes"},
@@ -52,7 +52,7 @@
 {"id":"78bdfce989ab","date":"2026-12-23","start":"2026-12-23T19:50:00+00:00","end":"2026-12-23T20:30:00+00:00","title":"Matahif al Maghreb"},
 {"id":"3a1d4ccdfa48","date":"2026-12-23","start":"2026-12-23T20:30:00+00:00","end":"2026-12-23T21:15:00+00:00","title":"Sira wa Massar"},
 {"id":"5840e0287592","date":"2026-12-23","start":"2026-12-23T21:15:00+00:00","end":"2026-12-23T22:05:00+00:00","title":"Atlas al Maghreb"},
-{"id":"ba41f3dd1696","date":"2026-12-23","start":"2026-12-23T22:05:00+00:00","end":"2026-12-23T23:05:00+00:00","title":"Li Nikach"},
+{"id":"ba41f3dd1696","date":"2026-12-23","start":"2026-12-23T22:05:00+00:00","end":"2026-12-23T23:05:00+00:00","title":"Li Nikach","live":true},
 {"id":"cbb189bb7c0e","date":"2026-12-23","start":"2026-12-23T23:05:00+00:00","end":"2026-12-23T23:55:00+00:00","title":"Marrou min houna"},
 {"id":"40ee798d5744","date":"2026-12-23","start":"2026-12-23T23:55:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"34bff108aec5","date":"2026-12-24","start":"2026-12-24T12:02:00+00:00","end":"2026-12-24T12:05:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},

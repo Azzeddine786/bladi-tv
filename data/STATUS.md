@@ -1,12 +1,12 @@
 # SNRT EPG - status of the last run
 
-- Run at: `2026-12-23T13:57:48Z` (schedule)
+- Run at: `2026-12-23T23:08:59Z` (schedule)
 - Result: **OK - data published**
 - Time zone: Africa/Casablanca, UTC offset now `+00:00` (tz database: pypi-tzdata 2026f)
 
 | Channel | Extraction | Decision | Programmes | Day tabs | Unknown end | Notes |
 |---|---|---|---|---|---|---|
-| Al Aoula | ok | published | 286 | 10 | 1 |  |
+| Al Aoula | ok | published | 276 | 7 | 1 |  |
 | Arryadia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 97 entries onto 6 day tabs |
 | Tamazight | ok | published | 183 | 10 | 8 |  |
 | Athaqafia | ok | published | 129 | 10 | 7 |  |
@@ -18,7 +18,6 @@
 ## Warnings
 ### Al Aoula
 - day panes inferred from the clock: the page structure offers no per-day container
-- 110 programme(s) outside the retention window dropped
 ### Tamazight
 - day panes inferred from the clock: the page structure offers no per-day container
 - ven 18/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
