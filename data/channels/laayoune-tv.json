@@ -1,10 +1,5 @@
-{"schemaVersion":1,"generatedAt":"2026-12-22T23:14:25Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-23T06:11:02Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
-{"id":"8ce5409fd00b","date":"2026-12-20","start":"2026-12-20T00:00:00+00:00","end":"2026-12-20T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
-{"id":"107b37a18d60","date":"2026-12-20","start":"2026-12-20T00:30:00+00:00","title":"amdah"},
-{"id":"8d89397dc2ed","date":"2026-12-20","start":"2026-12-20T22:00:00+00:00","end":"2026-12-20T22:30:00+00:00","title":"Al maida assahrawia"},
-{"id":"3e24b69c08fc","date":"2026-12-20","start":"2026-12-20T22:30:00+00:00","end":"2026-12-20T23:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"6c96e09d9669","date":"2026-12-20","start":"2026-12-20T23:00:00+00:00","end":"2026-12-21T00:00:00+00:00","title":"Saharat layali azawan"},
 {"id":"64fc53b63e25","date":"2026-12-21","start":"2026-12-21T00:00:00+00:00","end":"2026-12-21T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
 {"id":"0f58cdf2c85e","date":"2026-12-21","start":"2026-12-21T00:30:00+00:00","title":"amdah"},
 {"id":"c3d16176f7d3","date":"2026-12-21","start":"2026-12-21T22:00:00+00:00","end":"2026-12-21T22:15:00+00:00","title":"Hiraf watohaf"},
@@ -14,7 +9,7 @@
 {"id":"f3b568dd831d","date":"2026-12-21","start":"2026-12-21T23:30:00+00:00","end":"2026-12-22T00:00:00+00:00","title":"Safar wa istikchaf aabra assahrae"},
 {"id":"211c344f1246","date":"2026-12-22","start":"2026-12-22T00:00:00+00:00","end":"2026-12-22T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
 {"id":"3fad7f0a0263","date":"2026-12-22","start":"2026-12-22T00:30:00+00:00","title":"amdah"},
-{"id":"d86be9954e60","date":"2026-12-22","start":"2026-12-22T22:00:00+00:00","end":"2026-12-22T22:30:00+00:00","title":"Konoz Mina Sahra","live":true},
+{"id":"d86be9954e60","date":"2026-12-22","start":"2026-12-22T22:00:00+00:00","end":"2026-12-22T22:30:00+00:00","title":"Konoz Mina Sahra"},
 {"id":"2281e8d10c8b","date":"2026-12-22","start":"2026-12-22T22:30:00+00:00","end":"2026-12-22T23:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"1ca12a3e240a","date":"2026-12-22","start":"2026-12-22T23:00:00+00:00","end":"2026-12-22T23:30:00+00:00","title":"Maa naha"},
 {"id":"73ad2c335148","date":"2026-12-22","start":"2026-12-22T23:30:00+00:00","end":"2026-12-23T00:00:00+00:00","title":"Amnir"},
@@ -23,7 +18,7 @@
 {"id":"e1f07a3d0fd2","date":"2026-12-23","start":"2026-12-23T22:00:00+00:00","end":"2026-12-23T22:30:00+00:00","title":"Al maida assahrawia"},
 {"id":"1715826b8976","date":"2026-12-23","start":"2026-12-23T22:30:00+00:00","end":"2026-12-23T23:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"89aadb1c23d5","date":"2026-12-23","start":"2026-12-23T23:00:00+00:00","end":"2026-12-24T00:00:00+00:00","title":"Saharat layali azawan"},
-{"id":"7dcda3f20ceb","date":"2026-12-24","start":"2026-12-24T00:00:00+00:00","end":"2026-12-24T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
+{"id":"7dcda3f20ceb","date":"2026-12-24","start":"2026-12-24T00:00:00+00:00","end":"2026-12-24T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"En direct Série"},
 {"id":"3d937dbc4aba","date":"2026-12-24","start":"2026-12-24T00:30:00+00:00","title":"amdah"},
 {"id":"a12dc1bc9de3","date":"2026-12-24","start":"2026-12-24T22:00:00+00:00","end":"2026-12-24T22:23:00+00:00","title":"Ghab w jab"},
 {"id":"b5d91f057e7e","date":"2026-12-24","start":"2026-12-24T22:23:00+00:00","end":"2026-12-24T22:30:00+00:00","title":"agenda"},
