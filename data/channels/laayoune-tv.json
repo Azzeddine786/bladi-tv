@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-24T14:00:49Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-24T23:02:01Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
 {"id":"211c344f1246","date":"2026-12-22","start":"2026-12-22T00:00:00+00:00","end":"2026-12-22T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
 {"id":"3fad7f0a0263","date":"2026-12-22","start":"2026-12-22T00:30:00+00:00","title":"amdah"},
@@ -15,7 +15,7 @@
 {"id":"3d937dbc4aba","date":"2026-12-24","start":"2026-12-24T00:30:00+00:00","title":"amdah"},
 {"id":"a12dc1bc9de3","date":"2026-12-24","start":"2026-12-24T22:00:00+00:00","end":"2026-12-24T22:23:00+00:00","title":"Ghab w jab"},
 {"id":"b5d91f057e7e","date":"2026-12-24","start":"2026-12-24T22:23:00+00:00","end":"2026-12-24T22:30:00+00:00","title":"agenda"},
-{"id":"f2fdf1883a6c","date":"2026-12-24","start":"2026-12-24T22:30:00+00:00","end":"2026-12-24T23:00:00+00:00","title":"JT","category":"Journal"},
+{"id":"f2fdf1883a6c","date":"2026-12-24","start":"2026-12-24T22:30:00+00:00","end":"2026-12-24T23:00:00+00:00","title":"JT","category":"En direct Journal"},
 {"id":"d7df1ea55191","date":"2026-12-24","start":"2026-12-24T23:00:00+00:00","end":"2026-12-25T00:00:00+00:00","title":"ALFADA ARRIYADI"},
 {"id":"b57f2cb27f84","date":"2026-12-25","start":"2026-12-25T00:00:00+00:00","end":"2026-12-25T00:30:00+00:00","title":"Amnir"},
 {"id":"97ec59a62645","date":"2026-12-25","start":"2026-12-25T00:30:00+00:00","title":"amdah"},
