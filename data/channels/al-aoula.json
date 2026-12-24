@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-24T06:18:08Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-24T14:00:49Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"83aacca711bc","date":"2026-12-22","start":"2026-12-22T00:00:00+00:00","end":"2026-12-22T00:30:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"688323b0004a","date":"2026-12-22","start":"2026-12-22T00:30:00+00:00","end":"2026-12-22T01:05:00+00:00","title":"Bungalow"},
@@ -76,7 +76,7 @@
 {"id":"cf5e6981c53b","date":"2026-12-23","start":"2026-12-23T20:30:00+00:00","end":"2026-12-23T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"bd086f28a62b","date":"2026-12-23","start":"2026-12-23T21:20:00+00:00","end":"2026-12-23T21:30:00+00:00","title":"Météo","category":"Météo"},
 {"id":"be9116c053e1","date":"2026-12-23","start":"2026-12-23T21:30:00+00:00","end":"2026-12-23T22:30:00+00:00","title":"Programme Spécial"},
-{"id":"2992887323a8","date":"2026-12-23","start":"2026-12-23T22:30:00+00:00","end":"2026-12-23T23:00:00+00:00","title":"Ilm wa Hadara","live":true},
+{"id":"2992887323a8","date":"2026-12-23","start":"2026-12-23T22:30:00+00:00","end":"2026-12-23T23:00:00+00:00","title":"Ilm wa Hadara"},
 {"id":"4078543ce651","date":"2026-12-23","start":"2026-12-23T23:00:00+00:00","end":"2026-12-23T23:30:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"2c14ed7c3fa1","date":"2026-12-23","start":"2026-12-23T23:30:00+00:00","end":"2026-12-24T00:00:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"a8cc16fe7776","date":"2026-12-24","start":"2026-12-24T00:00:00+00:00","end":"2026-12-24T00:35:00+00:00","title":"Bungalow"},
@@ -97,7 +97,7 @@
 {"id":"417eb92a49f4","date":"2026-12-24","start":"2026-12-24T09:55:00+00:00","end":"2026-12-24T10:50:00+00:00","title":"Dounia Douara"},
 {"id":"0379c345af5d","date":"2026-12-24","start":"2026-12-24T10:50:00+00:00","end":"2026-12-24T11:45:00+00:00","title":"Oussrati"},
 {"id":"6da8d379509c","date":"2026-12-24","start":"2026-12-24T11:45:00+00:00","end":"2026-12-24T12:15:00+00:00","title":"Bungalow"},
-{"id":"216c9facd875","date":"2026-12-24","start":"2026-12-24T12:15:00+00:00","end":"2026-12-24T12:50:00+00:00","title":"Ana w yak"},
+{"id":"216c9facd875","date":"2026-12-24","start":"2026-12-24T12:15:00+00:00","end":"2026-12-24T12:50:00+00:00","title":"Ana w yak","live":true},
 {"id":"939c76e93755","date":"2026-12-24","start":"2026-12-24T12:50:00+00:00","end":"2026-12-24T13:00:00+00:00","title":"STAND UP"},
 {"id":"3ca6b7a4355f","date":"2026-12-24","start":"2026-12-24T13:00:00+00:00","end":"2026-12-24T13:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"15f874612577","date":"2026-12-24","start":"2026-12-24T13:20:00+00:00","end":"2026-12-24T13:30:00+00:00","title":"Météo","category":"Météo"},
