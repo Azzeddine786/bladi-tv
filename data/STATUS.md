@@ -1,24 +1,24 @@
 # SNRT EPG - status of the last run
 
-- Run at: `2026-12-24T23:02:01Z` (schedule)
+- Run at: `2026-12-25T06:18:40Z` (schedule)
 - Result: **OK - data published**
 - Time zone: Africa/Casablanca, UTC offset now `+00:00` (tz database: pypi-tzdata 2026f)
 
 | Channel | Extraction | Decision | Programmes | Day tabs | Unknown end | Notes |
 |---|---|---|---|---|---|---|
-| Al Aoula | ok | published | 245 | 7 | 1 |  |
+| Al Aoula | ok | published | 205 | 7 | 1 |  |
 | Arryadia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 97 entries onto 6 day tabs |
-| Tamazight | ok | published | 161 | 10 | 7 |  |
-| Athaqafia | ok | published | 111 | 10 | 7 |  |
+| Tamazight | ok | published | 138 | 10 | 6 |  |
+| Athaqafia | ok | published | 93 | 10 | 6 |  |
 | Al Maghribia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 88 entries onto 10 day tabs |
-| Assadissa | ok | published | 318 | 10 | 1 |  |
+| Assadissa | ok | published | 269 | 10 | 1 |  |
 | Aflam TV | no_source | no_source | 0 | 0 | 0 | Not listed in the channel switcher or grille menu of snrt.ma (2026-12-13): no official schedule found. |
-| Laâyoune TV | ok | published | 35 | 10 | 7 |  |
+| Laâyoune TV | ok | published | 29 | 10 | 6 |  |
 
 ## Warnings
 ### Al Aoula
 - day panes inferred from the clock: the page structure offers no per-day container
-- 31 programme(s) outside the retention window dropped
+- 71 programme(s) outside the retention window dropped
 ### Tamazight
 - day panes inferred from the clock: the page structure offers no per-day container
 - ven 18/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
@@ -32,10 +32,10 @@
 - sam 26/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
 ### Athaqafia
 - day panes inferred from the clock: the page structure offers no per-day container
-- 73 programme(s) outside the retention window dropped
+- 91 programme(s) outside the retention window dropped
 ### Assadissa
 - day panes inferred from the clock: the page structure offers no per-day container
-- 193 programme(s) outside the retention window dropped
+- 242 programme(s) outside the retention window dropped
 ### Laâyoune TV
 - day panes inferred from the clock: the page structure offers no per-day container
-- 23 programme(s) outside the retention window dropped
+- 29 programme(s) outside the retention window dropped
