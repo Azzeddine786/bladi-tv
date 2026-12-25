@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T06:18:40Z",
+  "generatedAt": "2026-12-25T13:59:02Z",
   "run": {
-    "startedAt": "2026-12-25T06:18:40Z",
+    "startedAt": "2026-12-25T13:59:02Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -9,7 +9,7 @@
     "robots": {
       "https://www.snrt.ma": "robots.txt read"
     },
-    "durationSeconds": 10.6,
+    "durationSeconds": 11.8,
     "ok": true,
     "publishedNewData": true
   },
@@ -121,27 +121,26 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 184,
-      "programmes": 93,
-      "unknownEnd": 6,
+      "programmes": 184,
+      "unknownEnd": 10,
       "tabDates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "parseMethod": "time-reset",
       "usedFallbackUrl": false,
       "error": null,
       "reasons": [],
       "warnings": [
-        "day panes inferred from the clock: the page structure offers no per-day container",
-        "91 programme(s) outside the retention window dropped"
+        "day panes inferred from the clock: the page structure offers no per-day container"
       ]
     },
     {
@@ -175,27 +174,26 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 511,
-      "programmes": 269,
+      "programmes": 511,
       "unknownEnd": 1,
       "tabDates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "parseMethod": "time-reset",
       "usedFallbackUrl": false,
       "error": null,
       "reasons": [],
       "warnings": [
-        "day panes inferred from the clock: the page structure offers no per-day container",
-        "242 programme(s) outside the retention window dropped"
+        "day panes inferred from the clock: the page structure offers no per-day container"
       ]
     },
     {
@@ -231,27 +229,26 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 58,
-      "programmes": 29,
-      "unknownEnd": 6,
+      "programmes": 58,
+      "unknownEnd": 10,
       "tabDates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "parseMethod": "time-reset",
       "usedFallbackUrl": false,
       "error": null,
       "reasons": [],
       "warnings": [
-        "day panes inferred from the clock: the page structure offers no per-day container",
-        "29 programme(s) outside the retention window dropped"
+        "day panes inferred from the clock: the page structure offers no per-day container"
       ]
     }
   ]
