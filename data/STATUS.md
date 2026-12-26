@@ -1,6 +1,6 @@
 # SNRT EPG - status of the last run
 
-- Run at: `2026-12-25T23:01:37Z` (schedule)
+- Run at: `2026-12-26T06:06:35Z` (schedule)
 - Result: **OK - data published**
 - Time zone: Africa/Casablanca, UTC offset now `+00:00` (tz database: pypi-tzdata 2026f)
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Al Aoula | ok | published | 396 | 10 | 1 |  |
 | Arryadia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 97 entries onto 6 day tabs |
-| Tamazight | ok | published | 138 | 10 | 6 |  |
+| Tamazight | ok | published | 108 | 10 | 5 |  |
 | Athaqafia | ok | published | 184 | 10 | 10 |  |
 | Al Maghribia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 84 entries onto 10 day tabs |
 | Assadissa | ok | published | 511 | 10 | 1 |  |

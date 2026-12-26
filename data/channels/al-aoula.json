@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-25T23:01:37Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-26T06:06:35Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"76366c95af72","date":"2026-12-25","start":"2026-12-25T07:00:00+00:00","end":"2026-12-25T07:05:00+00:00","title":"Hymne National + Coran","category":"Saint coran"},
 {"id":"beca998afc48","date":"2026-12-25","start":"2026-12-25T07:05:00+00:00","end":"2026-12-25T07:10:00+00:00","title":"Météo","category":"Météo"},
@@ -28,7 +28,7 @@
 {"id":"fc2bbd3bc004","date":"2026-12-25","start":"2026-12-25T19:30:00+00:00","end":"2026-12-25T20:30:00+00:00","title":"Chabab fil wajiha"},
 {"id":"802e1e7c2dac","date":"2026-12-25","start":"2026-12-25T20:30:00+00:00","end":"2026-12-25T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"b155132fe7d5","date":"2026-12-25","start":"2026-12-25T21:20:00+00:00","end":"2026-12-25T21:30:00+00:00","title":"Météo","category":"Météo"},
-{"id":"95b7732fa101","date":"2026-12-25","start":"2026-12-25T21:30:00+00:00","end":"2026-12-25T23:00:00+00:00","title":"Forssa Taniya","live":true},
+{"id":"95b7732fa101","date":"2026-12-25","start":"2026-12-25T21:30:00+00:00","end":"2026-12-25T23:00:00+00:00","title":"Forssa Taniya"},
 {"id":"116bba58a00f","date":"2026-12-25","start":"2026-12-25T23:00:00+00:00","end":"2026-12-25T23:30:00+00:00","title":"Masrah Al Aoula"},
 {"id":"13039ebdb8db","date":"2026-12-25","start":"2026-12-25T23:30:00+00:00","end":"2026-12-26T00:00:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"b795af551916","date":"2026-12-26","start":"2026-12-26T00:00:00+00:00","end":"2026-12-26T00:30:00+00:00","title":"Al Wajh Al Akhar"},

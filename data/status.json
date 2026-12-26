@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T23:01:37Z",
+  "generatedAt": "2026-12-26T06:06:35Z",
   "run": {
-    "startedAt": "2026-12-25T23:01:37Z",
+    "startedAt": "2026-12-26T06:06:35Z",
     "trigger": "schedule",
     "utcOffsetNow": "+00:00",
     "tzdata": "pypi-tzdata 2026f",
@@ -79,8 +79,8 @@
       "dayTabs": 10,
       "dayPanes": 10,
       "entries": 268,
-      "programmes": 138,
-      "unknownEnd": 6,
+      "programmes": 108,
+      "unknownEnd": 5,
       "tabDates": [
         "2026-12-18",
         "2026-12-19",
@@ -109,7 +109,7 @@
         "ven 25/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
         "sam 26/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
         "dim 27/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme",
-        "120 programme(s) outside the retention window dropped"
+        "150 programme(s) outside the retention window dropped"
       ]
     },
     {
