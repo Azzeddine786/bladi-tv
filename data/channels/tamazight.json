@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-27T05:55:18Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-27T22:24:28Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"04793b1024ee","date":"2026-12-25","start":"2026-12-25T00:30:00+00:00","end":"2026-12-25T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
 {"id":"bdcfad40fd37","date":"2026-12-25","start":"2026-12-25T01:00:00+00:00","end":"2026-12-25T02:30:00+00:00","title":"film"},
@@ -46,7 +46,7 @@
 {"id":"23eedb0b2386","date":"2026-12-26","start":"2026-12-26T19:30:00+00:00","end":"2026-12-26T20:15:00+00:00","title":"chabab mag"},
 {"id":"1e8651643d6c","date":"2026-12-26","start":"2026-12-26T20:15:00+00:00","end":"2026-12-26T20:30:00+00:00","title":"MRE"},
 {"id":"6d1fda20d05a","date":"2026-12-26","start":"2026-12-26T20:30:00+00:00","end":"2026-12-26T21:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"dd803cc096f6","date":"2026-12-26","start":"2026-12-26T21:00:00+00:00","end":"2026-12-26T22:30:00+00:00","title":"tamaghran gh","live":true},
+{"id":"dd803cc096f6","date":"2026-12-26","start":"2026-12-26T21:00:00+00:00","end":"2026-12-26T22:30:00+00:00","title":"tamaghran gh"},
 {"id":"39b3d5b4bbc2","date":"2026-12-26","start":"2026-12-26T22:30:00+00:00","end":"2026-12-26T23:00:00+00:00","title":"quafillatte achaire"},
 {"id":"6de5ecd89365","date":"2026-12-26","start":"2026-12-26T23:00:00+00:00","end":"2026-12-26T23:30:00+00:00","title":"panorama"},
 {"id":"4adda26f3d83","date":"2026-12-26","start":"2026-12-26T23:30:00+00:00","end":"2026-12-27T00:30:00+00:00","title":"wellcome"},
@@ -75,7 +75,7 @@
 {"id":"31718a73ebf5","date":"2026-12-27","start":"2026-12-27T20:15:00+00:00","end":"2026-12-27T20:30:00+00:00","title":"tadoussin gh"},
 {"id":"3d5868e9b39a","date":"2026-12-27","start":"2026-12-27T20:30:00+00:00","end":"2026-12-27T21:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"25b2909fa903","date":"2026-12-27","start":"2026-12-27T21:00:00+00:00","end":"2026-12-27T21:30:00+00:00","title":"majala attamina"},
-{"id":"f3509ecc4393","date":"2026-12-27","start":"2026-12-27T21:30:00+00:00","end":"2026-12-27T22:30:00+00:00","title":"imssdi"},
+{"id":"f3509ecc4393","date":"2026-12-27","start":"2026-12-27T21:30:00+00:00","end":"2026-12-27T22:30:00+00:00","title":"imssdi","live":true},
 {"id":"6977ae8b81bb","date":"2026-12-27","start":"2026-12-27T22:30:00+00:00","end":"2026-12-27T23:30:00+00:00","title":"quafillatte achaire"},
 {"id":"d9796e6759c5","date":"2026-12-27","start":"2026-12-27T23:30:00+00:00","end":"2026-12-28T00:30:00+00:00","title":"wellcome"},
 {"id":"e498cf97d77d","date":"2026-12-28","start":"2026-12-28T00:30:00+00:00","end":"2026-12-28T01:00:00+00:00","title":"JT + meteo","category":"Journal"},

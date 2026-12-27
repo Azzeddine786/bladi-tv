@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-27T05:55:18Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-27T22:24:28Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"76366c95af72","date":"2026-12-25","start":"2026-12-25T07:00:00+00:00","end":"2026-12-25T07:05:00+00:00","title":"Hymne National + Coran","category":"Saint coran"},
 {"id":"beca998afc48","date":"2026-12-25","start":"2026-12-25T07:05:00+00:00","end":"2026-12-25T07:10:00+00:00","title":"Météo","category":"Météo"},
@@ -68,7 +68,7 @@
 {"id":"50c2cc98e8fe","date":"2026-12-26","start":"2026-12-26T19:50:00+00:00","end":"2026-12-26T20:30:00+00:00","title":"LHAJ TAHER"},
 {"id":"a53ba5a55b86","date":"2026-12-26","start":"2026-12-26T20:30:00+00:00","end":"2026-12-26T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"2a701d76a5bc","date":"2026-12-26","start":"2026-12-26T21:20:00+00:00","end":"2026-12-26T21:30:00+00:00","title":"Météo","category":"Météo"},
-{"id":"77441f0ee862","date":"2026-12-26","start":"2026-12-26T21:30:00+00:00","end":"2026-12-26T23:40:00+00:00","title":"Stand up - Primes","live":true},
+{"id":"77441f0ee862","date":"2026-12-26","start":"2026-12-26T21:30:00+00:00","end":"2026-12-26T23:40:00+00:00","title":"Stand up - Primes"},
 {"id":"f7965fd60b5f","date":"2026-12-26","start":"2026-12-26T23:40:00+00:00","end":"2026-12-27T00:05:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"838077a36d7c","date":"2026-12-27","start":"2026-12-27T00:05:00+00:00","end":"2026-12-27T00:40:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"5caf0580df8a","date":"2026-12-27","start":"2026-12-27T00:40:00+00:00","end":"2026-12-27T02:00:00+00:00","title":"Moudawala"},
@@ -106,7 +106,7 @@
 {"id":"3873e1ff2d66","date":"2026-12-27","start":"2026-12-27T19:30:00+00:00","end":"2026-12-27T20:30:00+00:00","title":"BIYED W KHEL"},
 {"id":"1747c0401124","date":"2026-12-27","start":"2026-12-27T20:30:00+00:00","end":"2026-12-27T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"37691a546323","date":"2026-12-27","start":"2026-12-27T21:20:00+00:00","end":"2026-12-27T21:30:00+00:00","title":"Météo","category":"Météo"},
-{"id":"6396aca1c61a","date":"2026-12-27","start":"2026-12-27T21:30:00+00:00","end":"2026-12-27T22:30:00+00:00","title":"Moudawala"},
+{"id":"6396aca1c61a","date":"2026-12-27","start":"2026-12-27T21:30:00+00:00","end":"2026-12-27T22:30:00+00:00","title":"Moudawala","live":true},
 {"id":"0bd7942600a9","date":"2026-12-27","start":"2026-12-27T22:30:00+00:00","end":"2026-12-27T23:30:00+00:00","title":"Ichaa Mamlaka"},
 {"id":"14a975b73688","date":"2026-12-27","start":"2026-12-27T23:30:00+00:00","end":"2026-12-27T23:50:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"1ac4d9976b97","date":"2026-12-27","start":"2026-12-27T23:50:00+00:00","end":"2026-12-28T00:20:00+00:00","title":"Al Wajh Al Akhar"},
