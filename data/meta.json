@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T06:51:02Z",
-  "lastSuccessfulUpdate": "2026-12-28T06:51:02Z",
-  "contentGeneratedAt": "2026-12-28T06:51:02Z",
-  "dataVersion": "sha256:d98f6cca8986a81d43f2fea22e149f2356c8e86d8411e6192a01e7bb4a3a52b2",
+  "generatedAt": "2026-12-28T22:36:47Z",
+  "lastSuccessfulUpdate": "2026-12-28T22:36:47Z",
+  "contentGeneratedAt": "2026-12-28T22:36:47Z",
+  "dataVersion": "sha256:0fc213c108b678024cab848780ef117163c1bc2da9583236b6c0755bf232f4e3",
   "timezone": "Africa/Casablanca",
   "source": "https://www.snrt.ma/",
   "files": {
     "epg": {
       "path": "epg.json",
-      "bytes": 161296,
-      "sha256": "341934a804a6e1bc9638e4e3bd7e3549c1e37cd48b6742c7c12a14602a864584"
+      "bytes": 161298,
+      "sha256": "7dedcbee86fbfc62c4f95188c70fc11e9940f0e377f5b6fc47c0e18ab4f0ccb5"
     },
     "channels": {
       "al-aoula": {
         "path": "channels/al-aoula.json",
         "bytes": 53711,
-        "sha256": "a631cc6c37404e063967e01097deb2fbe6722240e5e9cfb31f292fb3ae940b7a"
+        "sha256": "8120e80a551768a4b356e04ed9d44baf6c5b49bee0c30d65898bbba75ff00cba"
       },
       "arryadia": {
         "path": "channels/arryadia.json",
         "bytes": 537,
-        "sha256": "91424177f16902544d27868151fe88d085009978fcf729526effae7bbccadc10"
+        "sha256": "bd08ee47aacc5580da3f39ee913bfaf95d31dbfb53d44ce3d4bdde815e056097"
       },
       "tamazight": {
         "path": "channels/tamazight.json",
         "bytes": 8109,
-        "sha256": "69fe4e600fcc6d59d2b057addba3051286a98af892cbfebe6217aeca6eb4de53"
+        "sha256": "6c1793cf198e0cd8ddd5cb40d6c5727fa33b2d3ff15268bb836835a9641ca25f"
       },
       "athaqafia": {
         "path": "channels/athaqafia.json",
         "bytes": 23231,
-        "sha256": "cc7cfad44206292ab1561ce6487d9a9239314a68d109cf89f81d29265b10ffce"
+        "sha256": "01e85210186936a7d66545d18c8037c72f9bd52fd9f63dc833b955fa157cc68b"
       },
       "al-maghribia": {
         "path": "channels/al-maghribia.json",
         "bytes": 550,
-        "sha256": "06d0c3168cbb511f6f46d2f12835e7cf6fc4b39f586e5599657a6ecee5a042b5"
+        "sha256": "a672206420639090e77cb9296680dfef32df072b0fbb30ae2adda462dea66e30"
       },
       "assadissa": {
         "path": "channels/assadissa.json",
         "bytes": 69426,
-        "sha256": "8e1a68716a4d8dc8139b0142ee8023a433445450ca549194f791924d6f266ee5"
+        "sha256": "647ebc7370a716d805c1566de08e7724644b7569b6706f2e1b4bc37b4b390cab"
       },
       "aflam-tv": {
         "path": "channels/aflam-tv.json",
         "bytes": 418,
-        "sha256": "9634e496015b28e1ee84a292f670ff9fd042971bf3142f6eaf9615e2edecdfb6"
+        "sha256": "97cccc0f64e7242fd4134492db54f3925f5857b0208f35ccf4c2e751c20f75ff"
       },
       "laayoune-tv": {
         "path": "channels/laayoune-tv.json",
-        "bytes": 7708,
-        "sha256": "7e06dae68e0d17d0ec71be074d8da75d3fcaaf441621616e3dd1a4e11498372f"
+        "bytes": 7710,
+        "sha256": "fdaee6db2768da8aa4d7e231f30972a89ac2d6ba57471509ca230152c21506f8"
       }
     }
   },
@@ -62,7 +62,7 @@
       "programmes": 365,
       "firstDate": "2026-12-26",
       "lastDate": "2027-01-04",
-      "lastSuccess": "2026-12-28T06:51:02Z",
+      "lastSuccess": "2026-12-28T22:36:47Z",
       "message": null
     },
     "arryadia": {
@@ -89,7 +89,7 @@
       "programmes": 164,
       "firstDate": "2026-12-26",
       "lastDate": "2027-01-03",
-      "lastSuccess": "2026-12-28T06:51:02Z",
+      "lastSuccess": "2026-12-28T22:36:47Z",
       "message": null
     },
     "al-maghribia": {
@@ -107,7 +107,7 @@
       "programmes": 473,
       "firstDate": "2026-12-26",
       "lastDate": "2027-01-04",
-      "lastSuccess": "2026-12-28T06:51:02Z",
+      "lastSuccess": "2026-12-28T22:36:47Z",
       "message": null
     },
     "aflam-tv": {
@@ -125,7 +125,7 @@
       "programmes": 53,
       "firstDate": "2026-12-26",
       "lastDate": "2027-01-04",
-      "lastSuccess": "2026-12-28T06:51:02Z",
+      "lastSuccess": "2026-12-28T22:36:47Z",
       "message": null
     }
   }

@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-28T06:51:02Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-28T22:36:47Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"assadissa","epgId":"AssadissaAr.ma","name":"Assadissa","logo":"https://www.snrt.ma/sites/default/files/2023-04/assadissa.png","sourceUrl":"https://www.snrt.ma/fr/node/4073","programmes":[
 {"id":"9ce8a512b971","date":"2026-12-26","start":"2026-12-26T00:15:00+00:00","end":"2026-12-26T00:45:00+00:00","title":"YAS'ALOUNAK"},
 {"id":"c3f9aa7ce6d4","date":"2026-12-26","start":"2026-12-26T00:45:00+00:00","end":"2026-12-26T02:00:00+00:00","title":"Alwan Mina Al Madih"},
