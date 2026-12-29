@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-29T07:18:55Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-29T20:05:18Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
 {"id":"d5990cfb2285","date":"2026-12-27","start":"2026-12-27T00:00:00+00:00","end":"2026-12-27T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
 {"id":"ed49e1efad7a","date":"2026-12-27","start":"2026-12-27T00:30:00+00:00","title":"amdah"},
@@ -7,7 +7,7 @@
 {"id":"a65bd5f4fac9","date":"2026-12-27","start":"2026-12-27T23:00:00+00:00","end":"2026-12-28T00:00:00+00:00","title":"Saharat layali azawan"},
 {"id":"6948713a99fc","date":"2026-12-28","start":"2026-12-28T00:00:00+00:00","end":"2026-12-28T00:30:00+00:00","title":"serie al tair ala man fargo 14","category":"Série"},
 {"id":"e31b4767191c","date":"2026-12-28","start":"2026-12-28T00:30:00+00:00","title":"amdah"},
-{"id":"634b4ae3fc6e","date":"2026-12-28","start":"2026-12-28T22:00:00+00:00","end":"2026-12-28T22:15:00+00:00","title":"Hiraf watohaf","live":true},
+{"id":"634b4ae3fc6e","date":"2026-12-28","start":"2026-12-28T22:00:00+00:00","end":"2026-12-28T22:15:00+00:00","title":"Hiraf watohaf"},
 {"id":"5c95a8dbf0a4","date":"2026-12-28","start":"2026-12-28T22:15:00+00:00","end":"2026-12-28T22:30:00+00:00","title":"Bismilahi lahi namdah"},
 {"id":"2c074c07237e","date":"2026-12-28","start":"2026-12-28T22:30:00+00:00","end":"2026-12-28T23:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"4d220d88bd32","date":"2026-12-28","start":"2026-12-28T23:00:00+00:00","end":"2026-12-28T23:30:00+00:00","title":"TOURATHAK LAK"},

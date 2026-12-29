@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-29T07:18:55Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-29T20:05:18Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"1986e2b05696","date":"2026-12-27","start":"2026-12-27T12:02:00+00:00","end":"2026-12-27T12:05:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"ff043d4985e3","date":"2026-12-27","start":"2026-12-27T12:05:00+00:00","end":"2026-12-27T13:00:00+00:00","title":"Al Bahit"},
@@ -31,7 +31,7 @@
 {"id":"e4aa2047eaca","date":"2026-12-28","start":"2026-12-28T19:59:00+00:00","end":"2026-12-28T20:33:00+00:00","title":"Al Bahit"},
 {"id":"27b063fc74e8","date":"2026-12-28","start":"2026-12-28T20:33:00+00:00","end":"2026-12-28T21:33:00+00:00","title":"Marrou min houna"},
 {"id":"3f778bb4f946","date":"2026-12-28","start":"2026-12-28T21:33:00+00:00","end":"2026-12-28T22:00:00+00:00","title":"Matahif al Maghreb"},
-{"id":"4e7677073bcc","date":"2026-12-28","start":"2026-12-28T22:00:00+00:00","end":"2026-12-28T22:40:00+00:00","title":"émission spécial","live":true},
+{"id":"4e7677073bcc","date":"2026-12-28","start":"2026-12-28T22:00:00+00:00","end":"2026-12-28T22:40:00+00:00","title":"émission spécial"},
 {"id":"118f3f018bfa","date":"2026-12-28","start":"2026-12-28T22:40:00+00:00","end":"2026-12-28T23:15:00+00:00","title":"Atlas al Maghreb"},
 {"id":"074535d082f2","date":"2026-12-28","start":"2026-12-28T23:15:00+00:00","end":"2026-12-29T00:00:00+00:00","title":"Sira wa Massar"},
 {"id":"21ab692b1ce8","date":"2026-12-29","start":"2026-12-29T00:00:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
@@ -45,7 +45,7 @@
 {"id":"58d1c3a7a81a","date":"2026-12-29","start":"2026-12-29T16:40:00+00:00","end":"2026-12-29T17:40:00+00:00","title":"sada al ibdaae"},
 {"id":"82b716ebf6b5","date":"2026-12-29","start":"2026-12-29T17:40:00+00:00","end":"2026-12-29T18:40:00+00:00","title":"Afak"},
 {"id":"9877b699638e","date":"2026-12-29","start":"2026-12-29T18:40:00+00:00","end":"2026-12-29T19:20:00+00:00","title":"émission spécial"},
-{"id":"d5a348d3193b","date":"2026-12-29","start":"2026-12-29T19:20:00+00:00","end":"2026-12-29T20:10:00+00:00","title":"Al Bahit"},
+{"id":"d5a348d3193b","date":"2026-12-29","start":"2026-12-29T19:20:00+00:00","end":"2026-12-29T20:10:00+00:00","title":"Al Bahit","live":true},
 {"id":"3fd84af4c3cf","date":"2026-12-29","start":"2026-12-29T20:10:00+00:00","end":"2026-12-29T20:40:00+00:00","title":"Zamane Attakafa"},
 {"id":"831b6640865d","date":"2026-12-29","start":"2026-12-29T20:40:00+00:00","end":"2026-12-29T21:15:00+00:00","title":"émission spécial"},
 {"id":"67986e7a91e8","date":"2026-12-29","start":"2026-12-29T21:15:00+00:00","end":"2026-12-29T22:00:00+00:00","title":"Sira wa Massar"},

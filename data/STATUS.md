@@ -1,6 +1,6 @@
 # SNRT EPG - status of the last run
 
-- Run at: `2026-12-29T07:18:55Z` (schedule)
+- Run at: `2026-12-29T20:05:18Z` (schedule)
 - Result: **OK - data published**
 - Time zone: Africa/Casablanca, UTC offset now `+00:00` (tz database: pypi-tzdata 2026f)
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Al Aoula | ok | published | 326 | 10 | 1 |  |
 | Arryadia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 97 entries onto 6 day tabs |
-| Tamazight | stale | stale | 31 | 10 | 2 | the published grille only covers 2026-12-18..2026-12-27; nothing for 2026-12-29 or later |
+| Tamazight | ok | published | 211 | 10 | 9 |  |
 | Athaqafia | ok | published | 145 | 10 | 8 |  |
 | Al Maghribia | error | error | 0 | 0 | 0 | page structure not recognised: cannot map 84 entries onto 10 day tabs |
 | Assadissa | ok | published | 421 | 10 | 1 |  |
@@ -21,15 +21,15 @@
 - 70 programme(s) outside the retention window dropped
 ### Tamazight
 - day panes inferred from the clock: the page structure offers no per-day container
-- ven 18/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- sam 19/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- dim 20/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- lun 21/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- mar 22/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- mer 23/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
-- jeu 24/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
 - ven 25/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
 - sam 26/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- dim 27/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- lun 28/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- mar 29/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- mer 30/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- jeu 31/12: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- ven 01/01: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
+- sam 02/01: entry 'fin des émissions' has no usable time ('1970-01-01 03:00:00'); not a programme
 ### Athaqafia
 - day panes inferred from the clock: the page structure offers no per-day container
 - 39 programme(s) outside the retention window dropped
