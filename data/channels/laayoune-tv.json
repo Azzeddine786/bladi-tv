@@ -1,11 +1,5 @@
-{"schemaVersion":1,"generatedAt":"2026-12-28T22:36:47Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-29T07:18:55Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"laayoune-tv","epgId":"LaayouneTVAr.ma","name":"Laâyoune TV","logo":"https://www.snrt.ma/sites/default/files/2023-04/laayoune.png","sourceUrl":"https://www.snrt.ma/fr/node/4069","programmes":[
-{"id":"cc5d624e2912","date":"2026-12-26","start":"2026-12-26T00:00:00+00:00","end":"2026-12-26T00:30:00+00:00","title":"serie al tair ala man fargo 12","category":"Série"},
-{"id":"4d0d9e6f1f31","date":"2026-12-26","start":"2026-12-26T00:30:00+00:00","title":"amdah"},
-{"id":"06825d7a6c76","date":"2026-12-26","start":"2026-12-26T22:00:00+00:00","end":"2026-12-26T22:30:00+00:00","title":"Konoz Mina Sahra"},
-{"id":"a98e32b714d3","date":"2026-12-26","start":"2026-12-26T22:30:00+00:00","end":"2026-12-26T23:00:00+00:00","title":"JT","category":"Journal"},
-{"id":"bb9accc4f4c1","date":"2026-12-26","start":"2026-12-26T23:00:00+00:00","end":"2026-12-26T23:30:00+00:00","title":"Maa naha"},
-{"id":"e5165f8c1683","date":"2026-12-26","start":"2026-12-26T23:30:00+00:00","end":"2026-12-27T00:00:00+00:00","title":"Amnir"},
 {"id":"d5990cfb2285","date":"2026-12-27","start":"2026-12-27T00:00:00+00:00","end":"2026-12-27T00:30:00+00:00","title":"serie al tair ala man fargo 13","category":"Série"},
 {"id":"ed49e1efad7a","date":"2026-12-27","start":"2026-12-27T00:30:00+00:00","title":"amdah"},
 {"id":"d4d8cc99daa0","date":"2026-12-27","start":"2026-12-27T22:00:00+00:00","end":"2026-12-27T22:30:00+00:00","title":"Al maida assahrawia"},
