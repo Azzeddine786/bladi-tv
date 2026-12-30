@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-30T06:43:19Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-30T23:14:07Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"al-aoula","epgId":"AlAoulaAr.ma","name":"Al Aoula","logo":"https://www.snrt.ma/sites/default/files/2023-03/alaoula.png","sourceUrl":"https://www.snrt.ma/fr/programmes/alaoula","programmes":[
 {"id":"2b271c0f28d4","date":"2026-12-28","start":"2026-12-28T00:20:00+00:00","end":"2026-12-28T00:50:00+00:00","title":"WARAA SITAR"},
 {"id":"d33a317e35eb","date":"2026-12-28","start":"2026-12-28T00:50:00+00:00","end":"2026-12-28T01:50:00+00:00","title":"Ard lbaraka"},
@@ -75,7 +75,7 @@
 {"id":"f26139f4e796","date":"2026-12-29","start":"2026-12-29T19:55:00+00:00","end":"2026-12-29T20:30:00+00:00","title":"Ana w yak"},
 {"id":"3e186992a63c","date":"2026-12-29","start":"2026-12-29T20:30:00+00:00","end":"2026-12-29T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"0fc17430234d","date":"2026-12-29","start":"2026-12-29T21:20:00+00:00","end":"2026-12-29T21:30:00+00:00","title":"Météo","category":"Météo"},
-{"id":"e76e82c2877e","date":"2026-12-29","start":"2026-12-29T21:30:00+00:00","end":"2026-12-29T22:30:00+00:00","title":"Nouqta Ila Sattr","live":true},
+{"id":"e76e82c2877e","date":"2026-12-29","start":"2026-12-29T21:30:00+00:00","end":"2026-12-29T22:30:00+00:00","title":"Nouqta Ila Sattr"},
 {"id":"2292084114ff","date":"2026-12-29","start":"2026-12-29T22:30:00+00:00","end":"2026-12-29T23:10:00+00:00","title":"Aam w Nhar"},
 {"id":"cff889c6d9ef","date":"2026-12-29","start":"2026-12-29T23:10:00+00:00","end":"2026-12-29T23:30:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"96b17c9b4c54","date":"2026-12-29","start":"2026-12-29T23:30:00+00:00","end":"2026-12-30T00:00:00+00:00","title":"Al Wajh Al Akhar"},
@@ -116,7 +116,7 @@
 {"id":"dddc7890efa4","date":"2026-12-30","start":"2026-12-30T20:30:00+00:00","end":"2026-12-30T21:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"4088825dc083","date":"2026-12-30","start":"2026-12-30T21:20:00+00:00","end":"2026-12-30T21:30:00+00:00","title":"Météo","category":"Météo"},
 {"id":"f22400668960","date":"2026-12-30","start":"2026-12-30T21:30:00+00:00","end":"2026-12-30T22:30:00+00:00","title":"BIYED W KHEL"},
-{"id":"37033d2799ad","date":"2026-12-30","start":"2026-12-30T22:30:00+00:00","end":"2026-12-30T23:00:00+00:00","title":"Ilm wa Hadara"},
+{"id":"37033d2799ad","date":"2026-12-30","start":"2026-12-30T22:30:00+00:00","end":"2026-12-30T23:00:00+00:00","title":"Ilm wa Hadara","live":true},
 {"id":"f4af2855de51","date":"2026-12-30","start":"2026-12-30T23:00:00+00:00","end":"2026-12-30T23:20:00+00:00","title":"Journal Télévisé","category":"Journal"},
 {"id":"84347eb7b6fd","date":"2026-12-30","start":"2026-12-30T23:20:00+00:00","end":"2026-12-30T23:55:00+00:00","title":"Al Wajh Al Akhar"},
 {"id":"4eed668ca202","date":"2026-12-30","start":"2026-12-30T23:55:00+00:00","end":"2026-12-31T00:30:00+00:00","title":"Bungalow"},

@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-30T06:43:19Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-30T23:14:07Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"e498cf97d77d","date":"2026-12-28","start":"2026-12-28T00:30:00+00:00","end":"2026-12-28T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
 {"id":"166ec5084806","date":"2026-12-28","start":"2026-12-28T01:00:00+00:00","end":"2026-12-28T02:30:00+00:00","title":"film"},
@@ -42,7 +42,7 @@
 {"id":"28b6710e1dc0","date":"2026-12-29","start":"2026-12-29T20:15:00+00:00","end":"2026-12-29T20:30:00+00:00","title":"magic code"},
 {"id":"eb978f3a791b","date":"2026-12-29","start":"2026-12-29T20:30:00+00:00","end":"2026-12-29T21:00:00+00:00","title":"JT","category":"Journal"},
 {"id":"30be7a13d75c","date":"2026-12-29","start":"2026-12-29T21:00:00+00:00","end":"2026-12-29T21:30:00+00:00","title":"imssdi"},
-{"id":"c002bac367ba","date":"2026-12-29","start":"2026-12-29T21:30:00+00:00","end":"2026-12-29T22:00:00+00:00","title":"hikayatte quarya","live":true},
+{"id":"c002bac367ba","date":"2026-12-29","start":"2026-12-29T21:30:00+00:00","end":"2026-12-29T22:00:00+00:00","title":"hikayatte quarya"},
 {"id":"0fbd036e7818","date":"2026-12-29","start":"2026-12-29T22:00:00+00:00","end":"2026-12-29T23:30:00+00:00","title":"film"},
 {"id":"b42308fed946","date":"2026-12-29","start":"2026-12-29T23:30:00+00:00","end":"2026-12-30T00:00:00+00:00","title":"Adlisse"},
 {"id":"b5e0c161ca18","date":"2026-12-30","start":"2026-12-30T00:00:00+00:00","end":"2026-12-30T00:30:00+00:00","title":"Mawrouth hay"},
