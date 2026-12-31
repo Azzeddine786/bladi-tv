@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2026-12-31T06:39:59Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2026-12-31T19:56:51Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"tamazight","epgId":"TamazightAr.ma","name":"Tamazight","logo":"https://www.snrt.ma/sites/default/files/2023-04/tamazight.png","sourceUrl":"https://www.snrt.ma/fr/node/4075","programmes":[
 {"id":"c96d081a63c6","date":"2026-12-29","start":"2026-12-29T00:30:00+00:00","end":"2026-12-29T01:00:00+00:00","title":"JT + meteo","category":"Journal"},
 {"id":"69a4893a288a","date":"2026-12-29","start":"2026-12-29T01:00:00+00:00","end":"2026-12-29T02:30:00+00:00","title":"film"},
@@ -70,7 +70,7 @@
 {"id":"6d738223be96","date":"2026-12-31","start":"2026-12-31T17:30:00+00:00","end":"2026-12-31T18:00:00+00:00","title":"ajial al ghad"},
 {"id":"952a6008efec","date":"2026-12-31","start":"2026-12-31T18:00:00+00:00","end":"2026-12-31T18:15:00+00:00","title":"JT","category":"Journal"},
 {"id":"1a3115fafc2d","date":"2026-12-31","start":"2026-12-31T18:15:00+00:00","end":"2026-12-31T19:15:00+00:00","title":"tawanza"},
-{"id":"bcda58b79258","date":"2026-12-31","start":"2026-12-31T19:15:00+00:00","end":"2026-12-31T19:30:00+00:00","title":"anamal n tmazightte"},
+{"id":"bcda58b79258","date":"2026-12-31","start":"2026-12-31T19:15:00+00:00","end":"2026-12-31T19:30:00+00:00","title":"anamal n tmazightte","live":true},
 {"id":"bec887152c4d","date":"2026-12-31","start":"2026-12-31T19:30:00+00:00","end":"2026-12-31T20:00:00+00:00","title":"imssdi"},
 {"id":"3af28e50b14f","date":"2026-12-31","start":"2026-12-31T20:00:00+00:00","end":"2026-12-31T20:15:00+00:00","title":"timertte n tzouri"},
 {"id":"f6b56e6e1556","date":"2026-12-31","start":"2026-12-31T20:15:00+00:00","end":"2026-12-31T20:30:00+00:00","title":"magic code"},
