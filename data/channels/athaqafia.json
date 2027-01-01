@@ -1,4 +1,4 @@
-{"schemaVersion":1,"generatedAt":"2027-01-01T07:07:03Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
+{"schemaVersion":1,"generatedAt":"2027-01-01T19:57:46Z","timezone":"Africa/Casablanca","source":"https://www.snrt.ma/","notes":["SNRT publishes start times only: 'end' is the start of the next programme on the same channel and is omitted when it cannot be known (last programme, sign-off marker, or an implausibly long gap)."],"channels":[
 {"id":"athaqafia","epgId":"AthaqafiaAr.ma","name":"Athaqafia","logo":"https://www.snrt.ma/sites/default/files/2023-04/attakafiya.png","sourceUrl":"https://www.snrt.ma/fr/node/4071","programmes":[
 {"id":"b3221646c494","date":"2026-12-30","start":"2026-12-30T00:00:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
 {"id":"59f9b18274fb","date":"2026-12-30","start":"2026-12-30T12:02:00+00:00","end":"2026-12-30T12:07:00+00:00","title":"Lecture du saint coran","category":"Saint coran"},
@@ -33,7 +33,7 @@
 {"id":"97868965d157","date":"2026-12-31","start":"2026-12-31T19:20:00+00:00","end":"2026-12-31T20:10:00+00:00","title":"Sira wa Massar"},
 {"id":"e829b6962bd5","date":"2026-12-31","start":"2026-12-31T20:10:00+00:00","end":"2026-12-31T20:40:00+00:00","title":"Matahif al Maghreb"},
 {"id":"6d8822abcbd1","date":"2026-12-31","start":"2026-12-31T20:40:00+00:00","end":"2026-12-31T21:30:00+00:00","title":"Li Nikach"},
-{"id":"20a2cf69a5ea","date":"2026-12-31","start":"2026-12-31T21:30:00+00:00","end":"2026-12-31T22:00:00+00:00","title":"Zamane Attakafa","live":true},
+{"id":"20a2cf69a5ea","date":"2026-12-31","start":"2026-12-31T21:30:00+00:00","end":"2026-12-31T22:00:00+00:00","title":"Zamane Attakafa"},
 {"id":"dcb2e6e892d6","date":"2026-12-31","start":"2026-12-31T22:00:00+00:00","end":"2026-12-31T22:30:00+00:00","title":"émission spécial"},
 {"id":"352915553c88","date":"2026-12-31","start":"2026-12-31T22:30:00+00:00","end":"2026-12-31T23:10:00+00:00","title":"Atlas al Maghreb"},
 {"id":"5636cec8261e","date":"2026-12-31","start":"2026-12-31T23:10:00+00:00","end":"2026-12-31T23:55:00+00:00","title":"Marrou min houna"},
@@ -50,7 +50,7 @@
 {"id":"3cc5268bd7bb","date":"2027-01-01","start":"2027-01-01T16:45:00+00:00","end":"2027-01-01T17:30:00+00:00","title":"Moubdiounes"},
 {"id":"23810f91d1c7","date":"2027-01-01","start":"2027-01-01T17:30:00+00:00","end":"2027-01-01T18:15:00+00:00","title":"Afak"},
 {"id":"dbeb9c6c38ab","date":"2027-01-01","start":"2027-01-01T18:15:00+00:00","end":"2027-01-01T19:05:00+00:00","title":"Ecologica"},
-{"id":"91740887ccad","date":"2027-01-01","start":"2027-01-01T19:05:00+00:00","end":"2027-01-01T19:40:00+00:00","title":"émission spécial"},
+{"id":"91740887ccad","date":"2027-01-01","start":"2027-01-01T19:05:00+00:00","end":"2027-01-01T19:40:00+00:00","title":"émission spécial","live":true},
 {"id":"b4914b1df0d0","date":"2027-01-01","start":"2027-01-01T19:40:00+00:00","end":"2027-01-01T20:20:00+00:00","title":"Bent Bladi"},
 {"id":"6004341e56f7","date":"2027-01-01","start":"2027-01-01T20:20:00+00:00","end":"2027-01-01T21:00:00+00:00","title":"Matahif al Maghreb"},
 {"id":"a69c4a80b3d6","date":"2027-01-01","start":"2027-01-01T21:00:00+00:00","end":"2027-01-01T22:05:00+00:00","title":"Li Nikach"},
